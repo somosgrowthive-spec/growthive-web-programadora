@@ -1,0 +1,912 @@
+{
+  "es": {
+    "meta": {
+      "title": "Growthive — Marketing Inmobiliario con Meta Ads y Google Ads | Impulsa. Crece. Destaca.",
+      "lang": "es"
+    },
+    "nav": {
+      "solutions": "Meta & Google Ads",
+      "clients": "Clientes",
+      "video": "Video & Airbnb",
+      "process": "Proceso",
+      "contact": "Contacto",
+      "faq": "Preguntas",
+      "auditBtn": "Auditoría Gratuita",
+      "mobileAuditBtn": "Solicitar Auditoría de Ads"
+    },
+    "hero": {
+      "crumbPath": "meta-ads-google-ads",
+      "titlePre": "Marketing Inmobiliario con ",
+      "titleAccent": "Meta Ads y Google Ads",
+      "titlePost": " que Convierte.",
+      "subtitle": "Diseñamos sistemas de pauta digital y automatización integrados con tu CRM para atraer compradores, vendedores e inversionistas calificados todos los meses, junto con producción audiovisual de alto impacto para tus propiedades.",
+      "ctaPrimary": "Solicitar Auditoría de Ads",
+      "ctaSecondary": "Ver Estrategia Meta & Google Ads",
+      "proof1": "<strong>Meta Ads + Google Ads</strong> enfocados en ROI",
+      "proof2": "<strong>275+</strong> oportunidades generadas",
+      "proof3": "<strong>$6.7M</strong> en volumen cerrado",
+      "proof4": "Integración <strong>Multi-CRM</strong>"
+    },
+    "lead": {
+      "kicker": "> growthive_ads(canales=[\"meta_ads\", \"google_ads\"])",
+      "heading": "¿Qué objetivo de marketing quieres impulsar primero?",
+      "desc": "Elige tu perfil para ver cómo combinamos pauta paga en Meta Ads y Google Ads con integración Multi-CRM y creativos audiovisuales de alto impacto.",
+      "tabs": {
+        "corredor": "Corredor Independiente",
+        "inmobiliaria": "Inmobiliaria / Desarrolladora",
+        "airbnb": "Operador / Anfitrión Airbnb"
+      },
+      "roles": {
+        "corredor": {
+          "badge": "Enfoque Principal · Meta Ads + Google Search",
+          "title": "Captación Constante de Compradores y Propietarios en tu Zona",
+          "summary": "Lanzamos campañas geolocalizadas en Meta Ads y búsquedas de alta intención en Google Ads conectadas directo a tu CRM y WhatsApp para agendar visitas y tasaciones.",
+          "anchorText": "Ver arquitectura de campañas →"
+        },
+        "inmobiliaria": {
+          "badge": "Enfoque Principal · Full-Funnel Ads + Multi-CRM",
+          "title": "Escala tu Inventario con Meta Ads, Google Ads y Seguimiento Automático",
+          "summary": "Integramos pauta continua para proyectos y reventa directamente con tu CRM actual, con seguimiento automatizado y trazabilidad clara por campaña.",
+          "anchorText": "Ver soluciones de pauta →"
+        },
+        "airbnb": {
+          "badge": "Ads de Reserva Directa + Producción Audiovisual",
+          "title": "Tráfico Directo para tu Web + Video Promocional & Tour Airbnb",
+          "summary": "Atraemos huéspedes con Meta y Google Ads hacia tu web directa, respaldado por videos promocionales desde material autorizado y tour de fotos por habitación para Airbnb.",
+          "anchorText": "Ver muestra Video & Airbnb →"
+        }
+      }
+    },
+    "trust": {
+      "kicker": "> aliados_y_marcas",
+      "label": "Empresas del sector inmobiliario, hipotecario y seguros que han trabajado con Growthive:",
+      "m1": "Oportunidades Creadas",
+      "m2": "Volumen en Transacciones Cerradas",
+      "m3": "Aceleración de Crecimiento",
+      "m4": "Volumen vs. Competencia",
+      "footnote": "*Proyección anualizada basada en el rendimiento de meses anteriores."
+    },
+    "solutions": {
+      "kicker": "> ecosistema_growthive_performance",
+      "title": "Meta Ads y Google Ads diseñados para escalar tu cartera inmobiliaria",
+      "subtitle": "Nuestro motor principal es la adquisición medible de leads mediante pauta paga inteligente e integración Multi-CRM, apoyado por producción audiovisual estratégica para convertir más oportunidades en cierres.",
+      "c1": {
+        "badge": "Motor Principal",
+        "title": "Meta Ads Inmobiliarios (Facebook & Instagram)",
+        "desc": "Campañas segmentadas por ubicación, ticket e intención para captar compradores, inversionistas y propietarios interesados en vender o alquilar, conectando cada lead directo a tu CRM y WhatsApp.",
+        "b1": "Creativos y copies probados para bienes raíces",
+        "b2": "Formularios sincronizados con tu CRM actual",
+        "b3": "Tu cuenta publicitaria y datos siempre son 100% tuyos",
+        "cta": "Auditar mi Meta Ads →"
+      },
+      "c2": {
+        "badge": "Motor Principal",
+        "title": "Google Ads de Alta Intención (Search & Performance Max)",
+        "desc": "Captura demanda activa en el momento exacto en que un cliente busca propiedades, proyectos o corredores en tu zona en Google Search, Maps y YouTube.",
+        "b1": "Palabras clave transaccionales de alta intención",
+        "b2": "Medición de conversiones y costo por lead calificado",
+        "b3": "Landing pages enfocadas en conversión a tu CRM",
+        "cta": "Auditar mi Google Ads →"
+      },
+      "c3": {
+        "badge": "Infraestructura Multi-CRM",
+        "title": "Integración Multi-CRM, Embudos & Seguimiento 24/7",
+        "desc": "Trabajamos con múltiples CRMs (HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce o flujos a medida) para unificar Meta Ads, Google Ads y formularios web sin fugas de prospectos.",
+        "b1": "Adaptado al CRM que ya utiliza tu inmobiliaria",
+        "b2": "Asignación automática de leads y recordatorios",
+        "b3": "Trazabilidad clara desde el clic hasta el cierre",
+        "cta": "Conectar mi CRM →"
+      },
+      "c4": {
+        "badge": "Producción Visual",
+        "title": "Video Promocional & Tour de Fotos Airbnb",
+        "desc": "Eleva el rendimiento de tus anuncios y ficha comercial convirtiendo fotos o clips autorizados en videos promocionales de alto impacto y secuencias por habitación para Airbnb.",
+        "b1": "Video promocional desde fotos o clips autorizados",
+        "b2": "Paquete Airbnb: selección y secuencia por habitación",
+        "b3": "Opción de recorrido interactivo 360° cotizable aparte",
+        "cta": "Ver muestra y detalles →"
+      }
+    },
+    "video": {
+      "kicker": "> produccion_visual(formatos=[\"video_promocional\", \"tour_airbnb\"])",
+      "pill": "Producción Audiovisual & Hospitalidad",
+      "title": "Video Promocional de Propiedades y Tour de Fotos para Airbnb",
+      "subtitle": "Elevamos la conversión de tus campañas en Meta Ads, Google Ads y tu web directa convirtiendo <strong>fotos o clips autorizados</strong> en videos promocionales de alto impacto. Para propiedades en <strong>Airbnb</strong>, incluimos en el mismo paquete la selección y secuencia de fotos por habitación.",
+      "hoverMotion": "Ver muestra en movimiento ↗",
+      "hoverAirbnb": "Ver secuencia Airbnb ↗",
+      "cards": {
+        "villaTitle": "Villa Brisa Marina",
+        "villaSub": "Video Promocional · Web del Operador, Meta Ads y Google Ads",
+        "villaTag": "Clips + Fotos Autorizadas",
+        "pentTitle": "Penthouse Horizonte",
+        "pentSub": "Reel Vertical 9:16 & Horizontal · Creativo para Pauta",
+        "pentTag": "Video Promocional",
+        "airbnbTitle": "Suite Coral Airbnb",
+        "airbnbSub": "Video Promocional + Tour de Fotos por Habitación",
+        "kitchenTitle": "Residencia Jardín Central",
+        "kitchenSub": "Edición desde Material Autorizado · Redes y Anuncios",
+        "c360Caption": "Recorrido Interactivo 360°",
+        "c360Title": "Experiencia Espacial 360°",
+        "c360Sub": "Adicional cotizado aparte según la captura disponible"
+      },
+      "tour": {
+        "kicker": "> tour_de_fotos_airbnb(incluido=true)",
+        "title": "Simulador de Secuencia de Fotos por Habitación",
+        "desc": "La documentación oficial de Airbnb describe el recorrido del anuncio como un <strong>tour de fotos</strong>. Así organizamos tus imágenes autorizadas habitación por habitación para maximizar claridad y reservas:",
+        "playBtn": "▶ Reproducir recorrido",
+        "stopBtn": "❚❚ Detener recorrido",
+        "roomBtns": [
+          { "title": "Fachada & Llegada", "sub": "Primera impresión y contexto exterior" },
+          { "title": "Sala Principal & Vista", "sub": "Amplitud, luz natural y área social" },
+          { "title": "Cocina & Comedor", "sub": "Equipamiento, barra y salida exterior" },
+          { "title": "Suite Principal & Terraza", "sub": "Descanso, ropa de cama y vista privada" }
+        ],
+        "rooms": [
+          {
+            "badge": "Habitación 01 de 04 · Llegada",
+            "title": "01. Llegada y Entorno Exterior",
+            "note": "Abrimos la secuencia situando al huésped: arquitectura exterior, piscina iluminada y acceso privado para generar deseo inmediato antes de entrar al detalle interior."
+          },
+          {
+            "badge": "Habitación 02 de 04 · Sala Social",
+            "title": "02. Sala Principal y Luz Natural",
+            "note": "Mostramos amplitud, orientación de la vista y distribución de asientos para que el viajero imagine su estadía desde el primer segundo."
+          },
+          {
+            "badge": "Habitación 03 de 04 · Cocina",
+            "title": "03. Cocina Equipada y Conexión al Jardín",
+            "note": "Ordenamos planos generales y detalles funcionales de la isla, electrodomésticos y comedor integrado para responder dudas prácticas sin texto largo."
+          },
+          {
+            "badge": "Habitación 04 de 04 · Suite Principal",
+            "title": "04. Suite Principal y Terraza Privada",
+            "note": "Cerramos la secuencia en el espacio de descanso: cama vestida, atmósfera serena y salida directa hacia el balcón o terraza."
+          }
+        ]
+      },
+      "scope": {
+        "s1Tag": "A · BASE DEL PAQUETE",
+        "s1Title": "Video Promocional de la Propiedad",
+        "s1Desc": "Pieza audiovisual creada a partir de <strong>fotos o clips autorizados</strong>, optimizada con ritmo y color para la web del operador, redes sociales y anuncios de Meta Ads / Google Ads.",
+        "s2Tag": "B · INCLUIDO PARA AIRBNB",
+        "s2Title": "Selección y Secuencia de Fotos por Habitación",
+        "s2Desc": "Estructuramos el orden del anuncio siguiendo el concepto oficial de <strong>tour de fotos por habitación</strong>.",
+        "s2Note": "<strong>Nota operativa previa:</strong> Antes de incluir la publicación de video dentro de la ficha de Airbnb en una propuesta, confirmamos primero que la cuenta del anfitrión tenga habilitada esa opción.",
+        "s3Tag": "C · ADICIONAL OPCIONAL",
+        "s3Title": "Recorrido Interactivo 360°",
+        "s3Desc": "Si el cliente desea un recorrido interactivo 360°, se <strong>cotiza aparte</strong> según la captura o material disponible del inmueble."
+      },
+      "projects": {
+        "villa": {
+          "format": "16:9 & 9:16 · Web del Operador, Meta Ads y Google Ads",
+          "kicker": "> video_promocional(origen=\"clips_y_fotos_autorizadas\")",
+          "title": "Villa Brisa Marina",
+          "desc": "Video promocional editado a partir de fotos y clips autorizados de la propiedad, con ritmo ágil para anuncios, redes sociales y la web del operador.",
+          "deliverables": ["Master 16:9 para web del operador", "Versión vertical 9:16 para Reels & Meta Ads", "Edición optimizada para retención en pauta"]
+        },
+        "penthouse": {
+          "format": "9:16 & 16:9 · Creativo para Pauta y Captación",
+          "kicker": "> video_promocional(origen=\"fotos_autorizadas_en_alta\")",
+          "title": "Penthouse Horizonte",
+          "desc": "Transformamos una sesión fotográfica autorizada en una pieza audiovisual en movimiento que resalta luz natural, acabados y vistas para mejorar el CTR en anuncios.",
+          "deliverables": ["Video promocional desde fotos autorizadas", "Cortes optimizados para Meta Ads & YouTube", "Adaptación para WhatsApp y portal del corredor"]
+        },
+        "airbnb": {
+          "format": "Paquete Airbnb · Video + Secuencia por Habitación",
+          "kicker": "> paquete_airbnb(incluye=\"tour_de_fotos_por_habitacion\")",
+          "title": "Suite Coral Airbnb",
+          "desc": "Combinamos el video promocional para la web directa del operador y redes con la selección y secuencia de fotos por habitación para el recorrido oficial de Airbnb. *Publicación de video dentro de la ficha sujeta a verificación previa de disponibilidad en la cuenta del anfitrión.",
+          "deliverables": ["Video promocional web & redes", "Selección y secuencia por habitación (Tour de Fotos)", "Confirmación previa de opción de video en Airbnb"]
+        },
+        "kitchen": {
+          "format": "16:9 & 4:5 · Redes Sociales y Anuncios",
+          "kicker": "> video_promocional(formato=\"multiplataforma\")",
+          "title": "Residencia Jardín Central",
+          "desc": "Edición dinámica centrada en fluidez espacial interior-exterior para captar compradores y huéspedes desde campañas pagas.",
+          "deliverables": ["Pieza principal + variación para anuncios", "Guía de orden visual para ficha comercial", "Opción 360° cotizable aparte según captura"]
+        }
+      },
+      "modalPause": "❚❚ Pausar Preview",
+      "modalResume": "▶ Reanudar Preview",
+      "modalCta": "Solicitar Muestra para mi Propiedad →"
+    },
+    "configurator": {
+      "kicker": "> configurador_estrategico",
+      "title": "Arma tu propuesta Growthive a medida",
+      "desc": "Elige tu escala y combina nuestros motores de pauta, integración Multi-CRM, embudos o producción visual para recibir una propuesta personalizada.",
+      "sliderLabel": "Corredores o propiedades activas:",
+      "unitSingle": "1 corredor / propiedad",
+      "unitPlural": "{n} corredores / propiedades",
+      "checksLabel": "Soluciones que deseas incluir:",
+      "opts": [
+        "Meta Ads Inmobiliarios",
+        "Google Ads (Search / PMax)",
+        "Integración Multi-CRM",
+        "Embudos & Landing Pages",
+        "Video + Tour Airbnb",
+        "Recorrido 360° (aparte)"
+      ],
+      "recTag": "Diagnóstico Instantáneo",
+      "cta": "Solicitar esta Propuesta →",
+      "titleEmpty": "Auditoría Exploratoria Growthive",
+      "summaryEmpty": "Selecciona al menos una solución a la izquierda para armar tu resumen o solicita una auditoría directa.",
+      "titleCore": "Sistema Core · Meta Ads + Google Ads",
+      "summaryCore": "Plan recomendado para {countLabel}: combinamos Meta Ads, Google Ads y automatización Multi-CRM{extra}.",
+      "extraSuffix": " junto con los recursos seleccionados",
+      "titleModular": "Ruta Modular: {list}",
+      "summaryModular": "Propuesta configurada para {countLabel}, sin contratos forzosos y con alcance claro por escrito.",
+      "bBase": "Auditoría inicial gratuita de tu mercado y presencia actual",
+      "bMeta": "Campañas en Meta Ads dentro de tu propia cuenta publicitaria",
+      "bGoogle": "Campañas de Google Search / PMax con medición por conversión",
+      "bCrm": "Conexión directa con tu CRM actual (HubSpot, GoHighLevel, Pipedrive, Zoho u otros)",
+      "bFunnels": "Diseño de embudos y landing pages orientadas a conversión",
+      "bVideo": "Video promocional desde material autorizado + tour de fotos Airbnb por habitación",
+      "b360": "Evaluación aparte de recorrido interactivo 360° según captura disponible"
+    },
+    "steps": {
+      "kicker": "> proceso_sin_friccion",
+      "title": "Cómo empezamos a escalar tus campañas",
+      "subtitle": "Sin contratos largos ni letras pequeñas. Control total de tus cuentas publicitarias desde el día uno.",
+      "s1Title": "Auditoría gratuita de Ads",
+      "s1Desc": "Revisamos tus campañas actuales en Meta Ads o Google Ads, la integración con tu CRM y tus materiales visuales para detectar fugas de presupuesto y oportunidades inmediatas.",
+      "s2Title": "Plan y alcance claro",
+      "s2Desc": "Recibes una estrategia por escrito centrada en Meta Ads y Google Ads, sumando conexión Multi-CRM, video promocional + tour Airbnb o cotización 360° aparte según tus metas.",
+      "s3Title": "Lanzamiento y trazabilidad",
+      "s3Desc": "Operamos dentro de tus propias cuentas, pagas la inversión publicitaria directo a Meta/Google y recibes cada oportunidad organizada en tu CRM."
+    },
+    "form": {
+      "kicker": "> diagnostico_estrategico",
+      "title": "Solicita tu auditoría de Meta Ads y Google Ads",
+      "desc": "Cuéntanos sobre tu operación inmobiliaria y recibe un diagnóstico accionable para escalar tus campañas, conectar tu CRM actual y aumentar tu tasa de cierre.",
+      "b1": "Revisión de estructura actual en Meta Ads y Google Ads",
+      "b2": "Arquitectura de integración según tu CRM (Multi-CRM)",
+      "b3": "Propuesta modular sin contratos forzosos",
+      "badge": "Auditoría sin compromiso",
+      "firstName": "Nombre *",
+      "lastName": "Apellido *",
+      "email": "Correo electrónico *",
+      "phone": "Teléfono / WhatsApp *",
+      "company": "Inmobiliaria / Empresa *",
+      "companyModal": "Inmobiliaria / Rol *",
+      "service": "Servicio principal *",
+      "notes": "Detalles de tu zona, CRM o propiedades",
+      "notesModal": "Cuéntanos brevemente tu zona, CRM o meta mensual",
+      "phFirst": "Ej. Camila",
+      "phLast": "Ej. Mendoza",
+      "phEmail": "nombre@tuinmobiliaria.com",
+      "phCompany": "Ej. Horizonte Bienes Raíces",
+      "phNotes": "Cuéntanos qué quieres lograr con Meta Ads, Google Ads, tu CRM o producción audiovisual.",
+      "searchCountry": "Buscar país o +código...",
+      "legalPre": "Al enviar este formulario aceptas nuestros",
+      "submitInline": "Solicitar Auditoría Gratuita →",
+      "modalKicker": "> solicitud_auditoria_growthive",
+      "modalTitle": "Solicita tu Auditoría de Meta Ads y Google Ads",
+      "modalSub": "Completa tus datos y recibe un diagnóstico personalizado para escalar tus campañas y flujo comercial.",
+      "submitModal": "Enviar Solicitud →",
+      "sending": "Enviando solicitud...",
+      "successLive": "<strong>¡Solicitud recibida con éxito!</strong> Nuestro equipo revisará tu cuenta y te contactará en menos de 24 horas hábiles.",
+      "successPreview": "<strong>¡Solicitud validada correctamente!</strong> Nuestro equipo está listo para atenderte. <a href=\"{waUrl}\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;font-weight:700;\">Enviar copia directa por WhatsApp ↗</a>",
+      "errorMsg": "No se pudo completar el envío en este momento. Intenta nuevamente o escríbenos por WhatsApp.",
+      "serviceOptions": [
+        "Meta Ads + Google Ads (Marketing Principal)",
+        "Solo Meta Ads Inmobiliarios",
+        "Solo Google Ads de Alta Intención",
+        "Video Promocional + Tour de Fotos Airbnb",
+        "Recorrido Interactivo 360° (Cotizar aparte)"
+      ]
+    },
+    "faq": {
+      "kicker": "> preguntas_frecuentes",
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Trabajan Meta Ads y Google Ads al mismo tiempo?",
+          "a": "Sí. Meta Ads genera demanda y conversaciones rápidas mostrando propiedades y valoraciones en tu zona, mientras Google Ads captura a quienes ya están buscando activamente comprar, vender o invertir. Ambos canales se conectan directamente a tu CRM."
+        },
+        {
+          "q": "¿Con qué CRMs pueden integrar mis campañas y formularios?",
+          "a": "Trabajamos con múltiples CRMs utilizados en el sector inmobiliario —como HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce y flujos conectados por webhook o WhatsApp— adaptándonos al sistema que ya opera tu equipo."
+        },
+        {
+          "q": "¿Quién es dueño de las cuentas publicitarias y los datos?",
+          "a": "Siempre tú. Operamos dentro de tu propia cuenta de Meta Ads, Google Ads y CRM; nunca necesitas compartir contraseñas personales y pagas la inversión publicitaria directamente a las plataformas."
+        },
+        {
+          "q": "¿Cómo funciona el servicio de Video Promocional y Tour de Fotos para Airbnb?",
+          "a": "Creamos un video promocional de la propiedad a partir de fotos o clips autorizados, listo para la web del operador, redes y anuncios. Para Airbnb incluimos en el mismo paquete la selección y secuencia de fotos por habitación (tour de fotos). Antes de incluir la publicación de video dentro de la ficha en una propuesta, confirmamos que el anfitrión tenga habilitada esa opción. El recorrido interactivo 360° se cotiza aparte según la captura disponible."
+        },
+        {
+          "q": "¿Exigen contratos a largo plazo y en cuánto tiempo lanzan las campañas?",
+          "a": "Trabajamos sin contratos de permanencia forzosa. Tras la auditoría gratuita y la alineación de tu cuenta de Meta Ads, Google Ads y CRM, estructuramos y lanzamos las primeras campañas en pocos días."
+        }
+      ]
+    },
+    "prefooter": {
+      "kicker": "> auditoria_gratuita(sin_compromiso)",
+      "prefix": "Cuéntanos qué quieres escalar:",
+      "phrases": [
+        "más leads con Meta Ads",
+        "demanda activa en Google Ads",
+        "citas ordenadas en tu CRM",
+        "más ventas y reservas"
+      ],
+      "sub": "Sin contratos forzosos. Respuesta en menos de 24 horas hábiles.",
+      "ctaPrimary": "Solicitar Auditoría de Ads →",
+      "ctaWs": "Escribir por WhatsApp",
+      "marquee": "Meta Ads Inmobiliarios ◆ Google Ads Search & PMax ◆ Integración Multi-CRM ◆ Embudos & Landing Pages ◆ Video Promocional de Propiedades ◆ Tour de Fotos Airbnb ◆ Recorrido 360° ◆ "
+    },
+    "footer": {
+      "desc": "Agencia de performance marketing inmobiliario enfocada en Meta Ads, Google Ads e integración Multi-CRM, con producción audiovisual estratégica para acelerar tus ventas.",
+      "colServices": "Servicios",
+      "s1": "Meta Ads Inmobiliarios",
+      "s2": "Google Ads de Alta Intención",
+      "s3": "Integración Multi-CRM",
+      "s4": "Video & Tour Airbnb",
+      "colExplore": "Explorar",
+      "e1": "Clientes y Resultados",
+      "e2": "Configurador de Plan",
+      "e3": "Solicitar Auditoría",
+      "e4": "Preguntas Frecuentes",
+      "colContact": "Contacto Directo",
+      "wsDirect": "WhatsApp Directo ↗",
+      "copy": "© 2026 Growthive. Todos los derechos reservados."
+    },
+    "chat": {
+      "title": "Asistente Growthive",
+      "sub": "Respuesta rápida para corredores",
+      "botMsg": "¡Hola! ¿Cuál es tu prioridad principal hoy?",
+      "o1": "Escalar leads con Meta & Google Ads",
+      "o2": "Conectar mis campañas con mi CRM",
+      "o3": "Video Promocional & Tour Airbnb",
+      "o4": "Cotizar Recorrido 360° (aparte)"
+    },
+    "terms": {
+      "linkLabel": "Términos y Condiciones",
+      "kicker": "> legal_somosgrowthive",
+      "title": "Términos y Condiciones",
+      "sections": [
+        {
+          "h": "Introducción",
+          "p": [
+            "Bienvenido a somosgrowthive.com (en adelante, “el Servicio”), operado por Growthive (en adelante, “la Compañía”, “nosotros” o “nuestro”). Estos Términos y Condiciones (“Términos”) regulan tu acceso y uso del Servicio. Al acceder o utilizar el Servicio, aceptas cumplir y quedar legalmente vinculado por estos Términos. Si no estás de acuerdo con alguna parte de estos Términos, no debes acceder ni utilizar el Servicio."
+          ]
+        },
+        {
+          "h": "Aceptación de los Términos",
+          "p": [
+            "Al acceder o utilizar el Servicio, reconoces haber leído, comprendido y aceptado estos Términos, así como nuestra Política de Privacidad, la cual se incorpora a estos Términos por referencia. Estos Términos constituyen un acuerdo legalmente vinculante entre tú y la Compañía. Si utilizas el Servicio en nombre de una entidad, declaras y garantizas que tienes la autoridad para vincular a dicha entidad con estos Términos."
+          ]
+        },
+        {
+          "h": "Elegibilidad del Usuario",
+          "p": [
+            "Para utilizar el Servicio, debes tener al menos 18 años de edad y contar con la capacidad legal para celebrar un contrato vinculante. Al utilizar el Servicio, declaras y garantizas que cumples con estos requisitos de elegibilidad. Nos reservamos el derecho de suspender o cancelar tu acceso al Servicio si determinamos que no cumples con estos requisitos. El acceso al Servicio puede estar restringido a determinadas ubicaciones geográficas."
+          ]
+        },
+        {
+          "h": "Responsabilidades del Usuario",
+          "p": [
+            "Aceptas utilizar el Servicio de manera responsable y de conformidad con todas las leyes y regulaciones aplicables. Aceptas no:"
+          ],
+          "ul": [
+            "Utilizar el Servicio para cualquier propósito ilegal o no autorizado.",
+            "Infringir los derechos de propiedad intelectual de la Compañía o de terceros.",
+            "Cargar, publicar o transmitir cualquier contenido difamatorio, obsceno, ofensivo, amenazante o que vulnere la privacidad de terceros.",
+            "Intentar obtener acceso no autorizado a cualquier parte del Servicio, cuentas de otros usuarios, sistemas informáticos o redes conectadas al Servicio.",
+            "Interferir o interrumpir la integridad o el rendimiento del Servicio o de los datos contenidos en él.",
+            "Realizar ingeniería inversa, descompilar o desensamblar cualquier parte del Servicio.",
+            "Utilizar robots, spiders, scrapers u otros medios automatizados para acceder al Servicio con cualquier fin sin nuestro permiso previo por escrito.",
+            "Suplantar a cualquier persona o entidad, o declarar falsamente o tergiversar tu afiliación con una persona o entidad."
+          ]
+        },
+        {
+          "h": "Propiedad Intelectual",
+          "p": [
+            "Todo el contenido y los materiales disponibles en el Servicio, incluidos, entre otros, textos, gráficos, logotipos, íconos, imágenes, clips de audio, descargas digitales, compilaciones de datos y software, son propiedad de la Compañía Growthive o de sus licenciantes y están protegidos por leyes de derechos de autor, marcas comerciales y demás leyes de propiedad intelectual.",
+            "No puedes modificar, copiar, distribuir, transmitir, mostrar, ejecutar, reproducir, publicar, otorgar licencias, crear obras derivadas, transferir ni vender ninguna información, software, productos o servicios obtenidos del Servicio sin el consentimiento previo por escrito de la Compañía.",
+            "Cualquier contenido que generes, cargues, publiques o transmitas a través del Servicio (“Contenido Generado por el Usuario”) sigue siendo de tu propiedad. Sin embargo, al proporcionar Contenido Generado por el Usuario, otorgas a la Compañía una licencia mundial, no exclusiva, libre de regalías, sublicenciable y transferible para usar, reproducir, distribuir, preparar obras derivadas, mostrar y ejecutar dicho contenido en relación con el Servicio y el negocio de la Compañía."
+          ]
+        },
+        {
+          "h": "Creación y Seguridad de la Cuenta",
+          "p": [
+            "Para acceder a ciertas funciones del Servicio, es posible que debas crear una cuenta. Eres responsable de mantener la confidencialidad de la información de tu cuenta, incluida tu contraseña, y de todas las actividades que ocurran bajo tu cuenta. Aceptas notificarnos de inmediato sobre cualquier uso no autorizado de tu cuenta o cualquier otra violación de seguridad. La Compañía no será responsable por pérdidas o daños derivados de tu incumplimiento de esta sección."
+          ]
+        },
+        {
+          "h": "Privacidad y Recolección de Datos",
+          "p": [
+            "Tu privacidad es muy importante para nosotros. Nuestra Política de Privacidad, disponible en https://somosgrowthive.com/privacy-policy/, describe cómo recopilamos, usamos, divulgamos y protegemos tu información personal. Al utilizar el Servicio, consientes la recopilación y el uso de tu información de acuerdo con nuestra Política de Privacidad. Te invitamos a revisarla para comprender nuestras prácticas de datos."
+          ],
+          "link": { "label": "Ver Política de Privacidad", "url": "https://somosgrowthive.com/privacy-policy/" }
+        },
+        {
+          "h": "Exenciones y Limitación de Responsabilidad",
+          "p": [
+            "EL SERVICIO SE PROPORCIONA “TAL CUAL” Y “SEGÚN DISPONIBILIDAD”, SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. LA COMPAÑÍA NO GARANTIZA QUE EL SERVICIO SEA ININTERRUMPIDO, LIBRE DE ERRORES O SEGURO.",
+            "EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, LA COMPAÑÍA NO SERÁ RESPONSABLE POR DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENTES O PUNITIVOS, INCLUIDOS, ENTRE OTROS, PÉRDIDA DE BENEFICIOS, DATOS, USO, FONDO DE COMERCIO U OTRAS PÉRDIDAS INTANGIBLES RESULTANTES DE: (I) TU ACCESO, USO O IMPOSIBILIDAD DE ACCEDER O USAR EL SERVICIO; (II) CUALQUIER CONDUCTA O CONTENIDO DE TERCEROS EN EL SERVICIO; (III) CUALQUIER CONTENIDO OBTENIDO DEL SERVICIO; Y (IV) EL ACCESO, USO O ALTERACIÓN NO AUTORIZADOS DE TUS TRANSMISIONES O CONTENIDO."
+          ]
+        },
+        {
+          "h": "Terminación",
+          "p": [
+            "Podemos suspender o cancelar tu acceso al Servicio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluido, sin limitación, el incumplimiento de estos Términos. Tras la terminación, tu derecho a utilizar el Servicio cesará de inmediato. Si deseas cancelar tu cuenta, puedes hacerlo simplemente dejando de utilizar el Servicio."
+          ]
+        },
+        {
+          "h": "Cambios en los Términos",
+          "p": [
+            "Nos reservamos el derecho, a nuestra entera discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es sustancial, haremos esfuerzos razonables para proporcionar un aviso con al menos 30 días de anticipación antes de que entren en vigor los nuevos términos. Lo que constituye un cambio sustancial se determinará a nuestra entera discreción. Al continuar accediendo o utilizando nuestro Servicio después de que dichas revisiones entren en vigor, aceptas quedar vinculado por los términos revisados."
+          ]
+        },
+        {
+          "h": "Ley Aplicable y Jurisdicción",
+          "p": [
+            "Estos Términos se regirán e interpretarán de acuerdo con las leyes de Venezuela, sin tener en cuenta sus disposiciones sobre conflicto de leyes. Cualquier disputa que surja de o en conexión con estos Términos se someterá a la jurisdicción exclusiva de los tribunales ubicados en Caracas – Venezuela."
+          ]
+        },
+        {
+          "h": "Información de Contacto",
+          "p": [
+            "Si tienes alguna pregunta sobre estos Términos, puedes contactarnos en: Email: hola@somosgrowthive.com"
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Growthive — Real Estate Marketing with Meta Ads & Google Ads | Impulsa. Crece. Destaca.",
+      "lang": "en"
+    },
+    "nav": {
+      "solutions": "Meta & Google Ads",
+      "clients": "Clients",
+      "video": "Video & Airbnb",
+      "process": "Process",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "auditBtn": "Free Ads Audit",
+      "mobileAuditBtn": "Request Free Ads Audit"
+    },
+    "hero": {
+      "crumbPath": "meta-ads-google-ads",
+      "titlePre": "Real Estate Marketing with ",
+      "titleAccent": "Meta Ads & Google Ads",
+      "titlePost": " Built to Convert.",
+      "subtitle": "We build paid acquisition systems and Multi-CRM automation to attract qualified buyers, sellers, and investors every month—paired with high-impact promotional video production for your properties.",
+      "ctaPrimary": "Request Free Ads Audit",
+      "ctaSecondary": "Explore Meta & Google Ads Strategy",
+      "proof1": "<strong>Meta Ads + Google Ads</strong> focused on ROI",
+      "proof2": "<strong>275+</strong> opportunities generated",
+      "proof3": "<strong>$6.7M</strong> closed transaction volume",
+      "proof4": "<strong>Multi-CRM</strong> Integration"
+    },
+    "lead": {
+      "kicker": "> growthive_ads(channels=[\"meta_ads\", \"google_ads\"])",
+      "heading": "Which marketing growth engine do you want to scale first?",
+      "desc": "Select your profile to see how we combine Meta Ads and Google Ads with Multi-CRM integration and high-converting property creatives.",
+      "tabs": {
+        "corredor": "Independent Broker / Agent",
+        "inmobiliaria": "Brokerage / Developer",
+        "airbnb": "Airbnb Operator / Host"
+      },
+      "roles": {
+        "corredor": {
+          "badge": "Core Focus · Meta Ads + Google Search",
+          "title": "Consistent Buyer and Seller Leads in Your Target Area",
+          "summary": "We launch hyper-local Meta Ads and high-intent Google Search campaigns connected directly to your CRM and WhatsApp to book showings and listing appointments.",
+          "anchorText": "See campaign architecture →"
+        },
+        "inmobiliaria": {
+          "badge": "Core Focus · Full-Funnel Ads + Multi-CRM",
+          "title": "Scale Inventory with Meta Ads, Google Ads & Automated Follow-Up",
+          "summary": "We connect continuous paid acquisition for new developments and resales straight into your existing CRM, with automated follow-up and clear campaign attribution.",
+          "anchorText": "Explore ad solutions →"
+        },
+        "airbnb": {
+          "badge": "Direct Booking Ads + Visual Production",
+          "title": "Direct Traffic to Your Website + Promo Video & Airbnb Photo Tour",
+          "summary": "We drive guest bookings via Meta & Google Ads to your direct booking site, supported by promotional videos built from authorized assets and room-by-room Airbnb photo sequencing.",
+          "anchorText": "View Video & Airbnb showcase →"
+        }
+      }
+    },
+    "trust": {
+      "kicker": "> trusted_partners",
+      "label": "Real estate, mortgage, and insurance brands that have scaled with Growthive:",
+      "m1": "Opportunities Created",
+      "m2": "Closed Transaction Volume",
+      "m3": "Market Growth Acceleration",
+      "m4": "Transaction Volume vs. Others",
+      "footnote": "*Annualized projection based on prior months' performance."
+    },
+    "solutions": {
+      "kicker": "> growthive_performance_ecosystem",
+      "title": "Meta Ads and Google Ads engineered to scale your real estate pipeline",
+      "subtitle": "Our core focus is measurable lead generation through paid media and Multi-CRM workflows, supported by strategic property video production to lift conversion rates.",
+      "c1": {
+        "badge": "Core Engine",
+        "title": "Real Estate Meta Ads (Facebook & Instagram)",
+        "desc": "Location-, price-tier-, and intent-targeted campaigns to attract buyers, investors, and homeowners looking to sell or lease—routing every lead straight into your CRM and WhatsApp.",
+        "b1": "Battle-tested real estate creatives and ad copy",
+        "b2": "Lead forms synced directly with your current CRM",
+        "b3": "You always retain 100% ownership of your ad account & data",
+        "cta": "Audit my Meta Ads →"
+      },
+      "c2": {
+        "badge": "Core Engine",
+        "title": "High-Intent Google Ads (Search & Performance Max)",
+        "desc": "Capture active demand at the exact moment prospects search for properties, developments, or real estate advisors in your market across Google Search, Maps, and YouTube.",
+        "b1": "High-intent transactional keyword architecture",
+        "b2": "Conversion tracking & cost-per-qualified-lead optimization",
+        "b3": "Conversion-focused landing pages wired to your CRM",
+        "cta": "Audit my Google Ads →"
+      },
+      "c3": {
+        "badge": "Multi-CRM Infrastructure",
+        "title": "Multi-CRM Integration, Funnels & 24/7 Follow-Up",
+        "desc": "We work across multiple CRMs (HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce, or custom webhooks) to unify Meta Ads, Google Ads, and web leads with zero drop-off.",
+        "b1": "Tailored to the CRM your brokerage already runs",
+        "b2": "Automated lead routing, tagging, and appointment reminders",
+        "b3": "Clear attribution from ad click to closed transaction",
+        "cta": "Connect my CRM →"
+      },
+      "c4": {
+        "badge": "Visual Production",
+        "title": "Promotional Property Video & Airbnb Photo Tour",
+        "desc": "Boost ad click-through rates and listing desirability by turning authorized photos or clips into high-impact promotional videos and room-by-room Airbnb sequences.",
+        "b1": "Promo video crafted from authorized photos or video clips",
+        "b2": "Airbnb package: room-by-room selection & sequencing",
+        "b3": "Optional interactive 360° tour quoted separately",
+        "cta": "View showcase & details →"
+      }
+    },
+    "video": {
+      "kicker": "> visual_production(formats=[\"promo_video\", \"airbnb_tour\"])",
+      "pill": "Video Production & Hospitality",
+      "title": "Property Promotional Videos & Airbnb Room-by-Room Photo Tours",
+      "subtitle": "We boost your Meta Ads, Google Ads, and direct booking site conversion by turning <strong>authorized photos or video clips</strong> into engaging promotional videos. For <strong>Airbnb</strong> listings, the same package includes curated room-by-room photo selection and sequencing.",
+      "hoverMotion": "View motion preview ↗",
+      "hoverAirbnb": "View Airbnb sequence ↗",
+      "cards": {
+        "villaTitle": "Brisa Marina Villa",
+        "villaSub": "Promotional Video · Operator Website, Meta Ads & Google Ads",
+        "villaTag": "Authorized Clips & Photos",
+        "pentTitle": "Horizonte Penthouse",
+        "pentSub": "9:16 Vertical Reel & Landscape · High-CTR Ad Creative",
+        "pentTag": "Promotional Video",
+        "airbnbTitle": "Coral Coastal Suite (Airbnb)",
+        "airbnbSub": "Promo Video + Room-by-Room Photo Tour",
+        "kitchenTitle": "Central Garden Residence",
+        "kitchenSub": "Edited from Authorized Assets · Social & Paid Ads",
+        "c360Caption": "Interactive 360° Tour",
+        "c360Title": "360° Spatial Experience",
+        "c360Sub": "Quoted separately based on available capture"
+      },
+      "tour": {
+        "kicker": "> airbnb_photo_tour(included=true)",
+        "title": "Room-by-Room Photo Sequence Simulator",
+        "desc": "Official Airbnb documentation describes the listing walkthrough as a <strong>photo tour</strong>. Here is how we organize your authorized imagery room by room to maximize clarity and bookings:",
+        "playBtn": "▶ Play walkthrough",
+        "stopBtn": "❚❚ Pause walkthrough",
+        "roomBtns": [
+          { "title": "Exterior & Arrival", "sub": "First impression and outdoor setting" },
+          { "title": "Main Living & View", "sub": "Space, natural light, and social area" },
+          { "title": "Kitchen & Dining", "sub": "Appliances, island, and patio flow" },
+          { "title": "Primary Suite & Terrace", "sub": "Comfort, bedding, and private view" }
+        ],
+        "rooms": [
+          {
+            "badge": "Room 01 of 04 · Arrival",
+            "title": "01. Arrival & Exterior Setting",
+            "note": "We open the sequence by anchoring the guest: architectural facade, lit infinity pool, and private entry to spark immediate desire before stepping inside."
+          },
+          {
+            "badge": "Room 02 of 04 · Living Area",
+            "title": "02. Main Living Room & Natural Light",
+            "note": "We highlight spatial flow, window orientation, and seating layout so travelers immediately picture their stay."
+          },
+          {
+            "badge": "Room 03 of 04 · Kitchen",
+            "title": "03. Equipped Kitchen & Courtyard Flow",
+            "note": "We sequence wide angles and functional details of the island, dining table, and garden doors to answer guest questions visually."
+          },
+          {
+            "badge": "Room 04 of 04 · Primary Suite",
+            "title": "04. Primary Suite & Private Terrace",
+            "note": "We close in the rest zone: crisp linens, serene lighting, and direct terrace access."
+          }
+        ]
+      },
+      "scope": {
+        "s1Tag": "A · CORE DELIVERABLE",
+        "s1Title": "Property Promotional Video",
+        "s1Desc": "A promotional video crafted from <strong>authorized photos or clips</strong>, edited with pacing and color grading for the operator's website, social media, and Meta / Google ad campaigns.",
+        "s2Tag": "B · INCLUDED FOR AIRBNB",
+        "s2Title": "Room-by-Room Photo Selection & Sequencing",
+        "s2Desc": "We structure your listing's visual order to align with Airbnb's official <strong>photo tour</strong> room-by-room format.",
+        "s2Note": "<strong>Operational check:</strong> Before including in-listing video publishing on Airbnb in any proposal, we verify upfront that the host's account has that feature enabled.",
+        "s3Tag": "C · OPTIONAL ADD-ON",
+        "s3Title": "Interactive 360° Virtual Tour",
+        "s3Desc": "If a client requests an interactive 360° tour, it is <strong>quoted separately</strong> depending on the available capture and property scope."
+      },
+      "projects": {
+        "villa": {
+          "format": "16:9 & 9:16 · Operator Website, Meta Ads & Google Ads",
+          "kicker": "> promo_video(source=\"authorized_clips_and_photos\")",
+          "title": "Brisa Marina Villa",
+          "desc": "Promotional property video edited from authorized photos and video clips, paced for paid ads, social reels, and the operator's direct booking website.",
+          "deliverables": ["16:9 Master for operator website", "9:16 Vertical cut for Reels & Meta Ads", "Edited for high ad watch-through rate"]
+        },
+        "penthouse": {
+          "format": "9:16 & 16:9 · Paid Ads & Listing Creative",
+          "kicker": "> promo_video(source=\"authorized_high_res_photos\")",
+          "title": "Horizonte Penthouse",
+          "desc": "We turn authorized photography into a fluid motion showcase highlighting golden-hour light, stone finishes, and skyline views to boost ad click-through rate.",
+          "deliverables": ["Promotional video from authorized photos", "Ad-ready cuts for Meta Ads & YouTube", "Formatted for WhatsApp & broker portals"]
+        },
+        "airbnb": {
+          "format": "Airbnb Package · Video + Room-by-Room Sequence",
+          "kicker": "> airbnb_package(includes=\"room_by_room_photo_tour\")",
+          "title": "Coral Coastal Suite (Airbnb)",
+          "desc": "Combines a promotional video for direct website & social ads with curated room-by-room photo sequencing for Airbnb's official photo tour. *In-listing video publishing on Airbnb is subject to prior verification of host account availability.",
+          "deliverables": ["Promo video for direct web & social", "Room-by-room selection & sequence (Photo Tour)", "Pre-check of Airbnb video option availability"]
+        },
+        "kitchen": {
+          "format": "16:9 & 4:5 · Social Media & Paid Campaigns",
+          "kicker": "> promo_video(format=\"multiplatform\")",
+          "title": "Central Garden Residence",
+          "desc": "Dynamic edit focused on indoor-outdoor living flow to capture high-intent buyers and guests from paid ad campaigns.",
+          "deliverables": ["Main edit + paid ad hook variation", "Visual ordering guide for listing pages", "Optional 360° tour quoted separately"]
+        }
+      },
+      "modalPause": "❚❚ Pause Preview",
+      "modalResume": "▶ Resume Preview",
+      "modalCta": "Request Sample for My Property →"
+    },
+    "configurator": {
+      "kicker": "> strategy_configurator",
+      "title": "Build your custom Growthive proposal",
+      "desc": "Adjust your team or portfolio size and combine our core ad engines, Multi-CRM integration, funnels, or video production to get a tailored roadmap.",
+      "sliderLabel": "Active agents or properties:",
+      "unitSingle": "1 agent / property",
+      "unitPlural": "{n} agents / properties",
+      "checksLabel": "Solutions to include:",
+      "opts": [
+        "Real Estate Meta Ads",
+        "Google Ads (Search / PMax)",
+        "Multi-CRM Integration",
+        "Funnels & Landing Pages",
+        "Promo Video + Airbnb Tour",
+        "360° Tour (quoted separately)"
+      ],
+      "recTag": "Instant Recommendation",
+      "cta": "Request This Proposal →",
+      "titleEmpty": "Growthive Exploratory Audit",
+      "summaryEmpty": "Select at least one solution on the left to build your summary or request a direct audit.",
+      "titleCore": "Core System · Meta Ads + Google Ads",
+      "summaryCore": "Recommended setup for {countLabel}: combining Meta Ads, Google Ads, and Multi-CRM automation{extra}.",
+      "extraSuffix": " alongside your selected solutions",
+      "titleModular": "Modular Roadmap: {list}",
+      "summaryModular": "Custom proposal configured for {countLabel} with no long-term lock-in and clear written scope.",
+      "bBase": "Free initial audit of your target market and current ad setup",
+      "bMeta": "Meta Ads campaigns built inside your own ad account",
+      "bGoogle": "Google Search / PMax campaigns with conversion tracking",
+      "bCrm": "Direct sync with your existing CRM (HubSpot, GoHighLevel, Pipedrive, Zoho & more)",
+      "bFunnels": "Conversion-focused landing pages and automated lead qualification funnels",
+      "bVideo": "Promotional video from authorized assets + room-by-room Airbnb photo tour",
+      "b360": "Separate evaluation & quote for interactive 360° tour based on capture"
+    },
+    "steps": {
+      "kicker": "> frictionless_onboarding",
+      "title": "How we launch and scale your campaigns",
+      "subtitle": "No long-term lock-ins or fine print. Full ownership of your ad accounts from day one.",
+      "s1Title": "Free Ads Audit",
+      "s1Desc": "We review your current Meta Ads or Google Ads setup, your CRM integration, and your listing creatives to uncover wasted spend and quick wins.",
+      "s2Title": "Clear Plan & Written Scope",
+      "s2Desc": "You receive a clear roadmap anchored in Meta Ads and Google Ads—adding Multi-CRM sync, promo video + Airbnb photo tour, or separate 360° quoting as needed.",
+      "s3Title": "Launch & Full Attribution",
+      "s3Desc": "We execute inside your own ad accounts, you pay ad spend directly to Meta/Google, and every qualified lead flows straight into your CRM."
+    },
+    "form": {
+      "kicker": "> strategic_diagnosis",
+      "title": "Request your Meta Ads & Google Ads audit",
+      "desc": "Tell us about your real estate operation and get an actionable roadmap to scale paid leads, connect your current CRM, and increase closings.",
+      "b1": "Full review of your Meta Ads & Google Ads structure",
+      "b2": "Tailored integration blueprint for your CRM (Multi-CRM)",
+      "b3": "Modular scope with zero long-term contracts",
+      "badge": "No-obligation audit",
+      "firstName": "First Name *",
+      "lastName": "Last Name *",
+      "email": "Work Email *",
+      "phone": "Phone / WhatsApp *",
+      "company": "Brokerage / Company *",
+      "companyModal": "Brokerage / Role *",
+      "service": "Primary Service *",
+      "notes": "Tell us about your market, CRM, or properties",
+      "notesModal": "Share your target area, CRM, or monthly goal",
+      "phFirst": "e.g. Jordan",
+      "phLast": "e.g. Alvarez",
+      "phEmail": "name@yourbrokerage.com",
+      "phCompany": "e.g. Horizon Real Estate",
+      "phNotes": "Tell us what you want to achieve with Meta Ads, Google Ads, your CRM, or property video.",
+      "searchCountry": "Search country or +code...",
+      "legalPre": "By submitting this form, you agree to our",
+      "submitInline": "Request Free Ads Audit →",
+      "modalKicker": "> growthive_audit_request",
+      "modalTitle": "Request Your Meta Ads & Google Ads Audit",
+      "modalSub": "Share your details to receive a custom growth plan for your campaigns and CRM pipeline.",
+      "submitModal": "Submit Request →",
+      "sending": "Submitting request...",
+      "successLive": "<strong>Request received!</strong> Our team will review your setup and reach out within 24 business hours.",
+      "successPreview": "<strong>Request validated!</strong> Our team is ready to help. <a href=\"{waUrl}\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;font-weight:700;\">Send a quick copy via WhatsApp ↗</a>",
+      "errorMsg": "We could not submit your request right now. Please try again or message us on WhatsApp.",
+      "serviceOptions": [
+        "Meta Ads + Google Ads (Core Marketing)",
+        "Real Estate Meta Ads Only",
+        "High-Intent Google Ads Only",
+        "Promo Video + Airbnb Photo Tour",
+        "Interactive 360° Tour (Separate Quote)"
+      ]
+    },
+    "faq": {
+      "kicker": "> frequently_asked_questions",
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Do you manage Meta Ads and Google Ads together?",
+          "a": "Yes. Meta Ads creates local demand and fast conversations around your listings and seller offers, while Google Ads captures high-intent prospects actively searching to buy, sell, or invest. Both channels route straight into your CRM."
+        },
+        {
+          "q": "Which CRMs can you integrate with our campaigns and forms?",
+          "a": "We integrate with multiple real estate CRMs—including HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce, and custom webhook/WhatsApp workflows—adapting cleanly to the stack your team already uses."
+        },
+        {
+          "q": "Who owns the ad accounts and campaign data?",
+          "a": "Always you. We work inside your own Meta Ads, Google Ads, and CRM accounts; you never share personal passwords and you pay ad spend directly to the platforms."
+        },
+        {
+          "q": "How does the Promotional Video & Airbnb Photo Tour package work?",
+          "a": "We produce a property promotional video from authorized photos or clips, ready for the operator's website, social media, and ad campaigns. For Airbnb, the same package includes room-by-room photo selection and sequencing (matching Airbnb's official photo tour guide). Before proposing in-listing video publishing on Airbnb, we first confirm the host's account has that option enabled. Interactive 360° tours are quoted separately based on available capture."
+        },
+        {
+          "q": "Do you require long-term contracts, and how fast can campaigns launch?",
+          "a": "We work with zero long-term lock-in contracts. After your initial free audit and aligning on Meta Ads, Google Ads, and CRM routing, we structure and launch your first campaigns within days."
+        }
+      ]
+    },
+    "prefooter": {
+      "kicker": "> free_audit(no_obligation)",
+      "prefix": "Tell us what you want to scale:",
+      "phrases": [
+        "more leads with Meta Ads",
+        "high-intent Google Ads traffic",
+        "organized appointments in your CRM",
+        "more sales and direct bookings"
+      ],
+      "sub": "No long-term contracts. Reply within 24 business hours.",
+      "ctaPrimary": "Request Free Ads Audit →",
+      "ctaWs": "Message on WhatsApp",
+      "marquee": "Real Estate Meta Ads ◆ Google Ads Search & PMax ◆ Multi-CRM Integration ◆ Funnels & Landing Pages ◆ Property Promotional Video ◆ Airbnb Photo Tour ◆ Interactive 360° ◆ "
+    },
+    "footer": {
+      "desc": "Real estate performance marketing agency specialized in Meta Ads, Google Ads, and Multi-CRM automation, paired with property promotional video production to accelerate closings.",
+      "colServices": "Services",
+      "s1": "Real Estate Meta Ads",
+      "s2": "High-Intent Google Ads",
+      "s3": "Multi-CRM Integration",
+      "s4": "Video & Airbnb Photo Tour",
+      "colExplore": "Explore",
+      "e1": "Clients & Results",
+      "e2": "Plan Configurator",
+      "e3": "Request Audit",
+      "e4": "FAQ",
+      "colContact": "Direct Contact",
+      "wsDirect": "Direct WhatsApp ↗",
+      "copy": "© 2026 Growthive. All rights reserved."
+    },
+    "chat": {
+      "title": "Growthive Assistant",
+      "sub": "Fast answers for real estate pros",
+      "botMsg": "Hi! What is your top priority today?",
+      "o1": "Scale leads with Meta & Google Ads",
+      "o2": "Connect campaigns with my CRM",
+      "o3": "Promo Video & Airbnb Photo Tour",
+      "o4": "Quote Interactive 360° (separate)"
+    },
+    "terms": {
+      "linkLabel": "Terms & Conditions",
+      "kicker": "> legal_somosgrowthive",
+      "title": "Terms & Conditions",
+      "sections": [
+        {
+          "h": "Introduction",
+          "p": [
+            "Welcome to somosgrowthive.com (hereinafter, “the Service”), operated by Growthive (hereinafter, “the Company”, “we”, “our”, or “us”). These Terms and Conditions (“Terms”) govern your access to and use of the Service. By accessing or using the Service, you agree to comply with and be legally bound by these Terms. If you do not agree with any part of these Terms, you must not access or use the Service."
+          ]
+        },
+        {
+          "h": "Acceptance of Terms",
+          "p": [
+            "By accessing or using the Service, you acknowledge that you have read, understood, and agreed to these Terms, as well as our Privacy Policy, which is incorporated into these Terms by reference. These Terms constitute a legally binding agreement between you and the Company. If you use the Service on behalf of an entity, you represent and warrant that you have the authority to bind that entity to these Terms."
+          ]
+        },
+        {
+          "h": "User Eligibility",
+          "p": [
+            "To use the Service, you must be at least 18 years old and have the legal capacity to enter into a binding contract. By using the Service, you represent and warrant that you meet these eligibility requirements. We reserve the right to suspend or terminate your access to the Service if we determine that you do not meet these requirements. Access to the Service may be restricted to certain geographical locations."
+          ]
+        },
+        {
+          "h": "User Responsibilities",
+          "p": [
+            "You agree to use the Service responsibly and in accordance with all applicable laws and regulations. You agree not to:"
+          ],
+          "ul": [
+            "Use the Service for any illegal or unauthorized purpose.",
+            "Infringe the intellectual property rights of the Company or third parties.",
+            "Upload, post, or transmit any content that is defamatory, obscene, offensive, threatening, or that violates the privacy of others.",
+            "Attempt to gain unauthorized access to any part of the Service, other user accounts, computer systems, or networks connected to the Service.",
+            "Interfere with or disrupt the integrity or performance of the Service or the data contained therein.",
+            "Reverse engineer, decompile, or disassemble any part of the Service.",
+            "Use any robot, spider, scraper, or other automated means to access the Service for any purpose without our express written permission.",
+            "Impersonate any person or entity, or falsely state or otherwise misrepresent your affiliation with a person or entity."
+          ]
+        },
+        {
+          "h": "Intellectual Property",
+          "p": [
+            "All content and materials available on the Service, including, but not limited to, text, graphics, logos, icons, images, audio clips, digital downloads, data compilations, and software, are the property of the Company Growthive or its licensors and are protected by copyright, trademark, and other intellectual property laws.",
+            "You may not modify, copy, distribute, transmit, display, perform, reproduce, publish, license, create derivative works from, transfer, or sell any information, software, products, or services obtained from the Service without the prior written consent of the Company.",
+            "Any content that you generate, upload, post, or transmit through the Service (“User-Generated Content”) remains your property. However, by providing User-Generated Content, you grant the Company a worldwide, non-exclusive, royalty-free, sublicensable, and transferable license to use, reproduce, distribute, prepare derivative works of, display, and perform the User-Generated Content in connection with the Service and the Company’s business."
+          ]
+        },
+        {
+          "h": "Account Creation and Security",
+          "p": [
+            "To access certain features of the Service, you may need to create an account. You are responsible for maintaining the confidentiality of your account information, including your password, and for all activities that occur under your account. You agree to notify us immediately of any unauthorized use of your account or any other breach of security. The Company will not be liable for any loss or damage arising from your failure to comply with this section."
+          ]
+        },
+        {
+          "h": "Privacy and Data Collection",
+          "p": [
+            "Your privacy is very important to us. Our Privacy Policy, available at https://somosgrowthive.com/privacy-policy/, describes how we collect, use, disclose, and protect your personal information. By using the Service, you consent to the collection and use of your information in accordance with our Privacy Policy. We encourage you to review our Privacy Policy to understand our data practices."
+          ],
+          "link": { "label": "View Privacy Policy", "url": "https://somosgrowthive.com/privacy-policy/" }
+        },
+        {
+          "h": "Disclaimers and Limitation of Liability",
+          "p": [
+            "THE SERVICE IS PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. THE COMPANY DOES NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR SECURE.",
+            "TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COMPANY SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING, BUT NOT LIMITED TO, LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (II) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE; (III) ANY CONTENT OBTAINED FROM THE SERVICE; AND (IV) UNAUTHORIZED ACCESS, USE, OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT, WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), OR ANY OTHER LEGAL THEORY, WHETHER OR NOT WE HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE, AND EVEN IF A REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE."
+          ]
+        },
+        {
+          "h": "Termination",
+          "p": [
+            "We may suspend or terminate your access to the Service immediately, without prior notice or liability, for any reason whatsoever, including, without limitation, if you breach these Terms. Upon termination, your right to use the Service will immediately cease. If you wish to terminate your account, you may do so by simply discontinuing use of the Service."
+          ]
+        },
+        {
+          "h": "Changes to Terms",
+          "p": [
+            "We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will make reasonable efforts to provide at least 30 days’ notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion. By continuing to access or use our Service after those revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, you must stop using the Service."
+          ]
+        },
+        {
+          "h": "Governing Law and Jurisdiction",
+          "p": [
+            "These Terms shall be governed and construed in accordance with the laws of Venezuela, without regard to its conflict of law provisions. Any dispute arising out of or in connection with these Terms shall be submitted to the exclusive jurisdiction of the courts located in Caracas – Venezuela."
+          ]
+        },
+        {
+          "h": "Contact Information",
+          "p": [
+            "If you have any questions about these Terms, you can contact us at: Email: hola@somosgrowthive.com"
+          ]
+        }
+      ]
+    }
+  }
+}
