@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Growthive — Marketing Inmobiliario con Meta Ads y Google Ads | Impulsa. Crece. Destaca.</title>
+  <meta name="description" content="Agencia de marketing digital para bienes raíces enfocada en Meta Ads, Google Ads e integración Multi-CRM, con producción de video promocional y tour de fotos para Airbnb." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=51637630" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="top-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Growthive — Impulsa. Crece. Destaca.">
+        <img src="./assets/growthive-logo-light.png" alt="Growthive — Impulsa. Crece. Destaca." class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#soluciones" data-i18n="nav.solutions">Meta &amp; Google Ads</a>
+        <a href="#resultados" data-i18n="nav.clients">Clientes</a>
+        <a href="#video-airbnb" data-i18n="nav.video">Video &amp; Airbnb</a>
+        <a href="#como-empezamos" data-i18n="nav.process">Proceso</a>
+        <a href="#contacto-auditoria" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="https://wa.me/584247271032?text=Hola%20Growthive%2C%20quiero%20informaci%C3%B3n%20sobre%20campa%C3%B1as%20de%20Meta%20Ads%20y%20Google%20Ads." target="_blank" rel="noopener" class="btn-ghost-ws" aria-label="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.81 14.11c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.33-1.75-.65-3.08-1.33-5.09-4.45-5.24-4.65-.15-.2-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.81-.39.2 0 .41.01.59.01.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.32.38-.46.51-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.31.15.49.13.67-.08.18-.21.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.78.84 2.09.99.31.15.51.23.59.36.08.13.08.75-.17 1.45z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <button type="button" class="btn-lime js-open-audit" data-i18n="nav.auditBtn">Auditoría Gratuita</button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav class="mobile-drawer-nav">
+      <div class="lang-switch mobile-lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="#soluciones" data-i18n="nav.solutions">Meta Ads &amp; Google Ads</a>
+      <a href="#resultados" data-i18n="nav.clients">Clientes y Resultados</a>
+      <a href="#video-airbnb" data-i18n="nav.video">Video &amp; Tour Airbnb</a>
+      <a href="#como-empezamos" data-i18n="nav.process">Proceso</a>
+      <a href="#contacto-auditoria" data-i18n="nav.contact">Contacto</a>
+      <a href="#preguntas" data-i18n="nav.faq">Preguntas Frecuentes</a>
+      <button type="button" class="btn-lime btn-full js-open-audit" data-i18n="nav.mobileAuditBtn">Solicitar Auditoría de Ads</button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 1. DARK ARCHITECTURAL GRID HERO -->
+    <section class="hero-section js-glow-zone" id="inicio">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-grid-highlight" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-terminal-crumb">
+          <span>somosgrowthive.com</span>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-path" data-i18n="hero.crumbPath">meta-ads-google-ads</span>
+          <span class="crumb-cursor" aria-hidden="true"></span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero.titlePre">Marketing Inmobiliario con </span><span class="text-lime" data-i18n="hero.titleAccent">Meta Ads y Google Ads</span><span data-i18n="hero.titlePost"> que Convierte.</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Diseñamos sistemas de pauta digital y automatización integrados con tu CRM para atraer compradores, vendedores e inversionistas calificados todos los meses. Además, potenciamos tu cierre con formación comercial y producción audiovisual para propiedades.
+        </p>
+
+        <div class="hero-cta-row">
+          <button type="button" class="btn-lime btn-lg js-open-audit" data-topic-idx="0">
+            <span data-i18n="hero.ctaPrimary">Solicitar Auditoría de Ads</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <a href="#soluciones" class="btn-outline-light btn-lg">
+            <span class="play-dot" aria-hidden="true">◆</span>
+            <span data-i18n="hero.ctaSecondary">Ver Estrategia Meta &amp; Google Ads</span>
+          </a>
+        </div>
+
+        <div class="hero-micro-proof">
+          <span data-i18n-html="hero.proof1"><strong>Meta Ads + Google Ads</strong> enfocados en ROI</span>
+          <span class="dot-sep" aria-hidden="true">•</span>
+          <span data-i18n-html="hero.proof2"><strong>275+</strong> oportunidades generadas</span>
+          <span class="dot-sep" aria-hidden="true">•</span>
+          <span data-i18n-html="hero.proof3"><strong>$6.7M</strong> en volumen cerrado</span>
+          <span class="dot-sep" aria-hidden="true">•</span>
+          <span data-i18n-html="hero.proof4">Integración <strong>Multi-CRM</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. OVERLAPPING FLOATING LEAD CARD -->
+    <section class="lead-bridge-section">
+      <div class="container">
+        <div class="lead-card">
+          <div class="lead-card-bar" aria-hidden="true"></div>
+          <div class="lead-card-content">
+            <div class="lead-copy-col">
+              <div class="mono-kicker" data-i18n="lead.kicker">&gt; growthive_ads(canales=[&quot;meta_ads&quot;, &quot;google_ads&quot;])</div>
+              <h2 class="lead-heading" data-i18n="lead.heading">¿Qué objetivo de marketing quieres impulsar primero?</h2>
+              <p class="lead-desc" data-i18n="lead.desc">
+                Elige tu perfil para ver cómo combinamos pauta paga en Meta Ads y Google Ads con integración Multi-CRM, formación comercial y creativos de alto impacto.
+              </p>
+
+              <div class="role-tabs" role="tablist" aria-label="Perfil inmobiliario">
+                <button type="button" class="role-tab is-active" role="tab" aria-selected="true" data-role="corredor" data-i18n="lead.tabs.corredor">
+                  Corredor Independiente
+                </button>
+                <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="inmobiliaria" data-i18n="lead.tabs.inmobiliaria">
+                  Inmobiliaria / Desarrolladora
+                </button>
+                <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="airbnb" data-i18n="lead.tabs.airbnb">
+                  Operador / Anfitrión Airbnb
+                </button>
+              </div>
+            </div>
+
+            <div class="role-result-panel" id="roleResultPanel" aria-live="polite">
+              <span class="role-badge" id="roleBadge">Enfoque Principal · Meta Ads + Google Search</span>
+              <h3 id="roleTitle">Captación Constante de Compradores y Propietarios en tu Zona</h3>
+              <p id="roleSummary">
+                Lanzamos campañas geolocalizadas en Meta Ads y búsquedas de alta intención en Google Ads conectadas directo a tu CRM y WhatsApp para agendar visitas y tasaciones.
+              </p>
+              <div class="role-actions">
+                <a href="#soluciones" class="role-link" id="roleAnchorLink">Ver arquitectura de campañas →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CLIENT LOGOS HORIZONTAL MARQUEE (ALL ON DARK) + REAL RESULTS -->
+    <section class="trust-metrics-section" id="resultados">
+      <div class="container">
+        <div class="logos-marquee-box">
+          <div class="logos-marquee-header">
+            <span class="mono-kicker" data-i18n="trust.kicker">&gt; aliados_y_marcas</span>
+            <span class="logos-label" data-i18n="trust.label">Empresas del sector inmobiliario, hipotecario y seguros que han trabajado con Growthive:</span>
+          </div>
+
+          <div class="logos-marquee-viewport" aria-label="Client logos marquee">
+            <div class="logos-marquee-track">
+              <div class="logo-tile logo-tile-dark"><img src="./assets/logos/compramos-casas-cash.png" alt="Compramos Casas Cash" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark"><img src="./assets/logos/pmi-puerto-rico.png" alt="PMI Puerto Rico" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark"><img src="./assets/logos/easy-mortgage.png" alt="Easy Mortgage" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark"><img src="./assets/logos/mr-home.png" alt="Mr. Home" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark"><img src="./assets/logos/decorinsa.png" alt="Decorinsa" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark"><img src="./assets/logos/ig-insurance.png" alt="IG Insurance" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark" aria-hidden="true"><img src="./assets/logos/compramos-casas-cash.png" alt="" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark" aria-hidden="true"><img src="./assets/logos/pmi-puerto-rico.png" alt="" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark" aria-hidden="true"><img src="./assets/logos/easy-mortgage.png" alt="" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark" aria-hidden="true"><img src="./assets/logos/mr-home.png" alt="" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark" aria-hidden="true"><img src="./assets/logos/decorinsa.png" alt="" loading="lazy" /></div>
+              <div class="logo-tile logo-tile-dark" aria-hidden="true"><img src="./assets/logos/ig-insurance.png" alt="" loading="lazy" /></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics-grid" id="metricsGrid">
+          <div class="metric-card">
+            <div class="metric-val" data-target="275" data-suffix="+">275+</div>
+            <div class="metric-label" data-i18n="trust.m1">Oportunidades Creadas</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-prefix="$" data-target="6.7" data-decimals="1" data-suffix="M">$6.7M</div>
+            <div class="metric-label" data-i18n="trust.m2">Volumen en Transacciones Cerradas</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-target="6" data-suffix="X">6X</div>
+            <div class="metric-label" data-i18n="trust.m3">Aceleración de Crecimiento</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-target="4" data-suffix="X">4X</div>
+            <div class="metric-label" data-i18n="trust.m4">Volumen vs. Competencia</div>
+          </div>
+        </div>
+        <p class="metrics-footnote" data-i18n="trust.footnote">*Proyección anualizada basada en el rendimiento de meses anteriores.</p>
+      </div>
+    </section>
+
+    <!-- 4. CORE SERVICES: META ADS & GOOGLE ADS FIRST -->
+    <section class="solutions-section" id="soluciones">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-kicker" data-i18n="solutions.kicker">&gt; ecosistema_growthive_performance</div>
+          <h2 class="section-title" data-i18n="solutions.title">Meta Ads y Google Ads diseñados para escalar tu cartera inmobiliaria</h2>
+          <p class="section-subtitle" data-i18n="solutions.subtitle">
+            Nuestro motor principal es la adquisición medible de leads mediante pauta paga inteligente e integración Multi-CRM, apoyado por producción audiovisual estratégica para convertir más oportunidades en cierres.
+          </p>
+        </div>
+
+        <div class="sx-cards-grid">
+          <article class="sx-card sx-card-primary">
+            <div class="sx-card-top-row">
+              <div class="sx-card-icon" aria-hidden="true">01</div>
+              <span class="core-badge" data-i18n="solutions.c1.badge">Motor Principal</span>
+            </div>
+            <h3 data-i18n="solutions.c1.title">Meta Ads Inmobiliarios (Facebook &amp; Instagram)</h3>
+            <p data-i18n="solutions.c1.desc">
+              Campañas segmentadas por ubicación, ticket e intención para captar compradores, inversionistas y propietarios interesados en vender o alquilar, conectando cada lead directo a tu CRM y WhatsApp.
+            </p>
+            <ul class="sx-card-list">
+              <li data-i18n="solutions.c1.b1">Creativos y copies probados para bienes raíces</li>
+              <li data-i18n="solutions.c1.b2">Formularios sincronizados con tu CRM actual</li>
+              <li data-i18n="solutions.c1.b3">Tu cuenta publicitaria y datos siempre son 100% tuyos</li>
+            </ul>
+            <button type="button" class="card-cta js-open-audit" data-topic-idx="1" data-i18n="solutions.c1.cta">Auditar mi Meta Ads →</button>
+          </article>
+
+          <article class="sx-card sx-card-primary">
+            <div class="sx-card-top-row">
+              <div class="sx-card-icon" aria-hidden="true">02</div>
+              <span class="core-badge" data-i18n="solutions.c2.badge">Motor Principal</span>
+            </div>
+            <h3 data-i18n="solutions.c2.title">Google Ads de Alta Intención (Search &amp; Performance Max)</h3>
+            <p data-i18n="solutions.c2.desc">
+              Captura demanda activa en el momento exacto en que un cliente busca propiedades, proyectos o corredores en tu zona en Google Search, Maps y YouTube.
+            </p>
+            <ul class="sx-card-list">
+              <li data-i18n="solutions.c2.b1">Palabras clave transaccionales de alta intención</li>
+              <li data-i18n="solutions.c2.b2">Medición de conversiones y costo por lead calificado</li>
+              <li data-i18n="solutions.c2.b3">Landing pages enfocadas en conversión a tu CRM</li>
+            </ul>
+            <button type="button" class="card-cta js-open-audit" data-topic-idx="2" data-i18n="solutions.c2.cta">Auditar mi Google Ads →</button>
+          </article>
+
+          <article class="sx-card">
+            <div class="sx-card-top-row">
+              <div class="sx-card-icon" aria-hidden="true">03</div>
+              <span class="secondary-badge" data-i18n="solutions.c3.badge">Infraestructura Multi-CRM</span>
+            </div>
+            <h3 data-i18n="solutions.c3.title">Integración Multi-CRM, Embudos &amp; Seguimiento 24/7</h3>
+            <p data-i18n="solutions.c3.desc">
+              Trabajamos con múltiples CRMs (HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce o flujos a medida) para unificar Meta Ads, Google Ads y formularios web sin fugas de prospectos.
+            </p>
+            <ul class="sx-card-list">
+              <li data-i18n="solutions.c3.b1">Adaptado al CRM que ya utiliza tu inmobiliaria</li>
+              <li data-i18n="solutions.c3.b2">Asignación automática de leads y recordatorios</li>
+              <li data-i18n="solutions.c3.b3">Trazabilidad clara desde el clic hasta el cierre</li>
+            </ul>
+            <button type="button" class="card-cta js-open-audit" data-topic-idx="0" data-i18n="solutions.c3.cta">Conectar mi CRM →</button>
+          </article>
+
+          <article class="sx-card">
+            <div class="sx-card-top-row">
+              <div class="sx-card-icon" aria-hidden="true">04</div>
+              <span class="secondary-badge" data-i18n="solutions.c4.badge">Producción Visual</span>
+            </div>
+            <h3 data-i18n="solutions.c4.title">Video Promocional &amp; Tour de Fotos Airbnb</h3>
+            <p data-i18n="solutions.c4.desc">
+              Eleva el rendimiento de tus anuncios y ficha comercial convirtiendo fotos o clips autorizados en videos promocionales de alto impacto y secuencias por habitación para Airbnb.
+            </p>
+            <ul class="sx-card-list">
+              <li data-i18n="solutions.c4.b1">Video promocional desde fotos o clips autorizados</li>
+              <li data-i18n="solutions.c4.b2">Paquete Airbnb: selección y secuencia por habitación</li>
+              <li data-i18n="solutions.c4.b3">Opción de recorrido interactivo 360° cotizable aparte</li>
+            </ul>
+            <a href="#video-airbnb" class="card-cta" data-i18n="solutions.c4.cta">Ver muestra y detalles →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRODUCCIÓN AUDIOVISUAL & HOSPITALIDAD -->
+    <section class="video-showcase-section" id="video-airbnb">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-kicker" data-i18n="video.kicker">&gt; produccion_visual(formatos=[&quot;video_promocional&quot;, &quot;tour_airbnb&quot;])</div>
+          <span class="pill-tag" data-i18n="video.pill">Producción Audiovisual &amp; Hospitalidad</span>
+          <h2 class="section-title" data-i18n="video.title">Video Promocional de Propiedades y Tour de Fotos para Airbnb</h2>
+          <p class="section-subtitle" data-i18n-html="video.subtitle">
+            Elevamos la conversión de tus campañas en Meta Ads, Google Ads y tu web directa convirtiendo <strong>fotos o clips autorizados</strong> en videos promocionales de alto impacto. Para propiedades en <strong>Airbnb</strong>, incluimos en el mismo paquete la selección y secuencia de fotos por habitación.
+          </p>
+        </div>
+
+        <div class="gallery-grid-top">
+          <article class="showcase-card" data-project="villa">
+            <div class="showcase-media ratio-16-9">
+              <img src="./assets/villa-exterior.jpg" alt="Residencia frente al mar" class="cinema-pan-a" loading="lazy" />
+              <div class="subtle-hover-hint" data-i18n="video.hoverMotion">Ver muestra en movimiento ↗</div>
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <h3 data-i18n="video.cards.villaTitle">Villa Brisa Marina</h3>
+                <p data-i18n="video.cards.villaSub">Video Promocional · Web del Operador, Meta Ads y Google Ads</p>
+              </div>
+              <span class="showcase-tag" data-i18n="video.cards.villaTag">Clips + Fotos Autorizadas</span>
+            </div>
+          </article>
+
+          <article class="showcase-card" data-project="penthouse">
+            <div class="showcase-media ratio-16-9">
+              <img src="./assets/penthouse-living.jpg" alt="Penthouse con vista panorámica" class="cinema-pan-b" loading="lazy" />
+              <div class="subtle-hover-hint" data-i18n="video.hoverMotion">Ver muestra en movimiento ↗</div>
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <h3 data-i18n="video.cards.pentTitle">Penthouse Horizonte</h3>
+                <p data-i18n="video.cards.pentSub">Reel Vertical 9:16 &amp; Horizontal · Creativo para Pauta</p>
+              </div>
+              <span class="showcase-tag" data-i18n="video.cards.pentTag">Video Promocional</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-grid-bottom">
+          <article class="showcase-card" data-project="airbnb">
+            <div class="showcase-media ratio-4-3">
+              <img src="./assets/airbnb-suite.jpg" alt="Suite Airbnb frente al mar" class="cinema-pan-c" loading="lazy" />
+              <div class="subtle-hover-hint" data-i18n="video.hoverAirbnb">Ver secuencia Airbnb ↗</div>
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <h3 data-i18n="video.cards.airbnbTitle">Suite Coral Airbnb</h3>
+                <p data-i18n="video.cards.airbnbSub">Video Promocional + Tour de Fotos por Habitación</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="showcase-card" data-project="kitchen">
+            <div class="showcase-media ratio-4-3">
+              <img src="./assets/kitchen-pavilion.jpg" alt="Cocina moderna abierta hacia jardín" class="cinema-pan-a" loading="lazy" />
+              <div class="subtle-hover-hint" data-i18n="video.hoverMotion">Ver muestra en movimiento ↗</div>
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <h3 data-i18n="video.cards.kitchenTitle">Residencia Jardín Central</h3>
+                <p data-i18n="video.cards.kitchenSub">Edición desde Material Autorizado · Redes y Anuncios</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="showcase-card showcase-360-card">
+            <div class="showcase-media ratio-4-3 showcase-360-visual">
+              <div class="orbit-ring" aria-hidden="true">
+                <div class="orbit-badge">360°</div>
+              </div>
+              <span class="orbit-caption" data-i18n="video.cards.c360Caption">Recorrido Interactivo 360°</span>
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <h3 data-i18n="video.cards.c360Title">Experiencia Espacial 360°</h3>
+                <p data-i18n="video.cards.c360Sub">Adicional cotizado aparte según la captura disponible</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Airbnb Room-by-Room Photo Tour Sequence Demo -->
+        <div class="airbnb-tour-widget">
+          <div class="airbnb-tour-header">
+            <div>
+              <span class="mono-kicker" data-i18n="video.tour.kicker">&gt; tour_de_fotos_airbnb(incluido=true)</span>
+              <h3 data-i18n="video.tour.title">Simulador de Secuencia de Fotos por Habitación</h3>
+              <p data-i18n-html="video.tour.desc">
+                La documentación oficial de Airbnb describe el recorrido del anuncio como un <strong>tour de fotos</strong>. Así organizamos tus imágenes autorizadas habitación por habitación para maximizar claridad y reservas:
+              </p>
+            </div>
+            <button type="button" class="btn-dark-lime" id="autoPlayTourBtn">▶ Reproducir recorrido</button>
+          </div>
+
+          <div class="airbnb-tour-grid">
+            <div class="room-list" role="tablist" aria-label="Airbnb room sequence">
+              <button type="button" class="room-step is-active" data-room="0">
+                <span class="room-idx">01</span>
+                <div>
+                  <strong data-i18n="video.tour.roomBtns.0.title">Fachada &amp; Llegada</strong>
+                  <span data-i18n="video.tour.roomBtns.0.sub">Primera impresión y contexto exterior</span>
+                </div>
+              </button>
+              <button type="button" class="room-step" data-room="1">
+                <span class="room-idx">02</span>
+                <div>
+                  <strong data-i18n="video.tour.roomBtns.1.title">Sala Principal &amp; Vista</strong>
+                  <span data-i18n="video.tour.roomBtns.1.sub">Amplitud, luz natural y área social</span>
+                </div>
+              </button>
+              <button type="button" class="room-step" data-room="2">
+                <span class="room-idx">03</span>
+                <div>
+                  <strong data-i18n="video.tour.roomBtns.2.title">Cocina &amp; Comedor</strong>
+                  <span data-i18n="video.tour.roomBtns.2.sub">Equipamiento, barra y salida exterior</span>
+                </div>
+              </button>
+              <button type="button" class="room-step" data-room="3">
+                <span class="room-idx">04</span>
+                <div>
+                  <strong data-i18n="video.tour.roomBtns.3.title">Suite Principal &amp; Terraza</strong>
+                  <span data-i18n="video.tour.roomBtns.3.sub">Descanso, ropa de cama y vista privada</span>
+                </div>
+              </button>
+            </div>
+
+            <div class="room-preview-stage">
+              <div class="room-preview-image-wrap">
+                <img id="roomPreviewImg" src="./assets/villa-exterior.jpg" alt="Fachada y Llegada" />
+                <span class="room-pill-overlay" id="roomPreviewBadge">Habitación 01 de 04 · Llegada</span>
+              </div>
+              <div class="room-preview-caption">
+                <h4 id="roomPreviewTitle">01. Llegada y Entorno Exterior</h4>
+                <p id="roomPreviewNote">
+                  Abrimos la secuencia situando al huésped: arquitectura exterior, piscina iluminada y acceso privado para generar deseo inmediato antes de entrar al detalle interior.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-scope-grid">
+          <div class="scope-box">
+            <span class="scope-num" data-i18n="video.scope.s1Tag">A · BASE DEL PAQUETE</span>
+            <h4 data-i18n="video.scope.s1Title">Video Promocional de la Propiedad</h4>
+            <p data-i18n-html="video.scope.s1Desc">
+              Pieza audiovisual creada a partir de <strong>fotos o clips autorizados</strong>, optimizada con ritmo y color para la web del operador, redes sociales y anuncios de Meta Ads / Google Ads.
+            </p>
+          </div>
+          <div class="scope-box">
+            <span class="scope-num" data-i18n="video.scope.s2Tag">B · INCLUIDO PARA AIRBNB</span>
+            <h4 data-i18n="video.scope.s2Title">Selección y Secuencia de Fotos por Habitación</h4>
+            <p data-i18n-html="video.scope.s2Desc">
+              Estructuramos el orden del anuncio siguiendo el concepto oficial de <strong>tour de fotos por habitación</strong>.
+            </p>
+            <div class="compliance-callout" data-i18n-html="video.scope.s2Note">
+              <strong>Nota operativa previa:</strong> Antes de incluir la publicación de video dentro de la ficha de Airbnb en una propuesta, confirmamos primero que la cuenta del anfitrión tenga habilitada esa opción.
+            </div>
+          </div>
+          <div class="scope-box">
+            <span class="scope-num" data-i18n="video.scope.s3Tag">C · ADICIONAL OPCIONAL</span>
+            <h4 data-i18n="video.scope.s3Title">Recorrido Interactivo 360°</h4>
+            <p data-i18n-html="video.scope.s3Desc">
+              Si el cliente desea un recorrido interactivo 360°, se <strong>cotiza aparte</strong> según la captura o material disponible del inmueble.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INTERACTIVE PLAN CONFIGURATOR -->
+    <section class="configurator-section" id="configurador">
+      <div class="container">
+        <div class="configurator-card">
+          <div class="config-left">
+            <div class="mono-kicker" data-i18n="configurator.kicker">&gt; configurador_estrategico</div>
+            <h2 data-i18n="configurator.title">Arma tu propuesta Growthive a medida</h2>
+            <p data-i18n="configurator.desc">Elige tu escala y combina nuestros motores de pauta, integración Multi-CRM, formación o producción visual para recibir una propuesta personalizada.</p>
+
+            <div class="config-control">
+              <label for="agentsSlider">
+                <span data-i18n="configurator.sliderLabel">Corredores o propiedades activas:</span>
+                <strong id="agentsCountLabel">3 corredores / propiedades</strong>
+              </label>
+              <input type="range" id="agentsSlider" min="1" max="15" value="3" />
+            </div>
+
+            <div class="config-control">
+              <span class="control-label" data-i18n="configurator.checksLabel">Soluciones que deseas incluir:</span>
+              <div class="check-pills">
+                <label class="check-pill">
+                  <input type="checkbox" class="js-cfg-check" data-cfg-key="meta" checked />
+                  <span data-i18n="configurator.opts.0">Meta Ads Inmobiliarios</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" class="js-cfg-check" data-cfg-key="google" checked />
+                  <span data-i18n="configurator.opts.1">Google Ads (Search / PMax)</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" class="js-cfg-check" data-cfg-key="crm" checked />
+                  <span data-i18n="configurator.opts.2">Integración Multi-CRM</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" class="js-cfg-check" data-cfg-key="funnels" />
+                  <span data-i18n="configurator.opts.3">Embudos &amp; Landing Pages</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" class="js-cfg-check" data-cfg-key="video" />
+                  <span data-i18n="configurator.opts.4">Video + Tour Airbnb</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" class="js-cfg-check" data-cfg-key="tour360" />
+                  <span data-i18n="configurator.opts.5">Recorrido 360° (aparte)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="config-right" aria-live="polite">
+            <span class="config-rec-tag" data-i18n="configurator.recTag">Diagnóstico Instantáneo</span>
+            <h3 id="cfgPlanTitle">Sistema Core · Meta Ads + Google Ads</h3>
+            <p id="cfgPlanSummary"></p>
+            <ul class="cfg-bullets" id="cfgPlanBullets"></ul>
+            <button type="button" id="cfgOpenAuditBtn" class="btn-lime btn-lg btn-full" data-i18n="configurator.cta">
+              Solicitar esta Propuesta →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. HOW WE START -->
+    <section class="steps-section" id="como-empezamos">
+      <div class="container">
+        <div class="section-header">
+          <div class="mono-kicker" data-i18n="steps.kicker">&gt; proceso_sin_friccion</div>
+          <h2 class="section-title" data-i18n="steps.title">Cómo empezamos a escalar tus campañas</h2>
+          <p class="section-subtitle" data-i18n="steps.subtitle">
+            Sin contratos largos ni letras pequeñas. Control total de tus cuentas publicitarias desde el día uno.
+          </p>
+        </div>
+
+        <ol class="sx-steps-grid">
+          <li class="sx-step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="steps.s1Title">Auditoría gratuita de Ads</h3>
+            <p data-i18n="steps.s1Desc">
+              Revisamos tus campañas actuales en Meta Ads o Google Ads, la integración con tu CRM y tus materiales visuales para detectar fugas de presupuesto y oportunidades inmediatas.
+            </p>
+          </li>
+          <li class="sx-step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="steps.s2Title">Plan y alcance claro</h3>
+            <p data-i18n="steps.s2Desc">
+              Recibes una estrategia por escrito centrada en Meta Ads y Google Ads, sumando conexión Multi-CRM, video promocional + tour Airbnb o cotización 360° aparte según tus metas.
+            </p>
+          </li>
+          <li class="sx-step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="steps.s3Title">Lanzamiento y trazabilidad</h3>
+            <p data-i18n="steps.s3Desc">
+              Operamos dentro de tus propias cuentas, pagas la inversión publicitaria directo a Meta/Google y recibes cada oportunidad organizada en tu CRM.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 9. EMBEDDED AUDIT & CONTACT FORM SECTION -->
+    <section class="hubspot-section" id="contacto-auditoria">
+      <div class="container">
+        <div class="hubspot-grid">
+          <div class="hubspot-copy">
+            <div class="mono-kicker" data-i18n="form.kicker">&gt; diagnostico_estrategico</div>
+            <h2 class="section-title" data-i18n="form.title">Solicita tu auditoría de Meta Ads y Google Ads</h2>
+            <p class="lead-p" data-i18n="form.desc">
+              Cuéntanos sobre tu operación inmobiliaria y recibe un diagnóstico accionable para escalar tus campañas, conectar tu CRM actual y aumentar tu tasa de cierre.
+            </p>
+            <ul class="hs-benefits">
+              <li data-i18n="form.b1">Revisión de estructura actual en Meta Ads y Google Ads</li>
+              <li data-i18n="form.b2">Arquitectura de integración según tu CRM (Multi-CRM)</li>
+              <li data-i18n="form.b3">Propuesta modular sin contratos forzosos</li>
+            </ul>
+          </div>
+
+          <div class="hubspot-form-card">
+            <div class="hs-card-badge" data-i18n="form.badge">Auditoría sin compromiso</div>
+            <div id="hubspotInlineEmbedTarget"></div>
+            <form id="inlineHubspotForm" class="hs-form js-hubspot-form" data-form-location="inline-page">
+              <div class="form-row">
+                <label>
+                  <span data-i18n="form.firstName">Nombre *</span>
+                  <input type="text" name="firstname" required data-i18n-placeholder="form.phFirst" placeholder="Ej. Camila" />
+                </label>
+                <label>
+                  <span data-i18n="form.lastName">Apellido *</span>
+                  <input type="text" name="lastname" required data-i18n-placeholder="form.phLast" placeholder="Ej. Mendoza" />
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  <span data-i18n="form.email">Correo electrónico *</span>
+                  <input type="email" name="email" required data-i18n-placeholder="form.phEmail" placeholder="nombre@tuinmobiliaria.com" />
+                </label>
+                <label>
+                  <span data-i18n="form.phone">Teléfono / WhatsApp *</span>
+                  <div class="phone-input-group">
+                    <div class="country-picker" data-default-iso="US">
+                      <input type="hidden" class="phone-country-code" value="+1" />
+                      <button type="button" class="country-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Código de país">
+                        <span class="cp-flag"></span>
+                        <span class="cp-dial">+1</span>
+                        <span class="cp-caret" aria-hidden="true">▾</span>
+                      </button>
+                      <div class="country-dropdown" hidden>
+                        <input type="search" class="country-search" data-i18n-placeholder="form.searchCountry" placeholder="Buscar país o +código..." autocomplete="off" />
+                        <ul class="country-list" role="listbox"></ul>
+                      </div>
+                    </div>
+                    <input type="tel" name="phone" required placeholder="424 727 1032" />
+                  </div>
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  <span data-i18n="form.company">Inmobiliaria / Empresa *</span>
+                  <input type="text" name="company" required data-i18n-placeholder="form.phCompany" placeholder="Ej. Horizonte Bienes Raíces" />
+                </label>
+                <label>
+                  <span data-i18n="form.service">Servicio principal *</span>
+                  <select name="service_interest" id="inlineServiceSelect" class="js-service-select" required>
+                    <option value="Meta Ads + Google Ads (Marketing Principal)">Meta Ads + Google Ads (Marketing Principal)</option>
+                    <option value="Solo Meta Ads Inmobiliarios">Solo Meta Ads Inmobiliarios</option>
+                    <option value="Solo Google Ads de Alta Intención">Solo Google Ads de Alta Intención</option>
+                    <option value="Video Promocional + Tour de Fotos Airbnb">Video Promocional + Tour de Fotos Airbnb</option>
+                    <option value="Recorrido Interactivo 360° (Cotizar aparte)">Recorrido Interactivo 360° (Cotizar aparte)</option>
+                  </select>
+                </label>
+              </div>
+              <label>
+                <span data-i18n="form.notes">Detalles de tu zona, CRM o propiedades</span>
+                <textarea name="message" id="inlineMessageBox" rows="3" data-i18n-placeholder="form.phNotes" placeholder="Cuéntanos qué quieres lograr con Meta Ads, Google Ads, tu CRM o producción audiovisual."></textarea>
+              </label>
+
+              <button type="submit" class="btn-lime btn-lg btn-full" data-i18n="form.submitInline">Solicitar Auditoría Gratuita →</button>
+              <p class="form-legal-note">
+                <span data-i18n="form.legalPre">Al enviar este formulario aceptas nuestros</span>
+                <button type="button" class="link-inline js-open-terms" data-i18n="terms.linkLabel">Términos y Condiciones</button>.
+              </p>
+              <div class="hs-form-feedback" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. EXPANDABLE FAQ ACCORDION -->
+    <section class="faq-section" id="preguntas">
+      <div class="container faq-container">
+        <div class="section-header">
+          <div class="mono-kicker" data-i18n="faq.kicker">&gt; preguntas_frecuentes</div>
+          <h2 class="section-title" data-i18n="faq.title">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span data-i18n="faq.items.0.q">¿Trabajan Meta Ads y Google Ads al mismo tiempo?</span>
+              <span class="faq-icon" aria-hidden="true">−</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.items.0.a">Sí. Meta Ads genera demanda y conversaciones rápidas mostrando propiedades y valoraciones en tu zona, mientras Google Ads captura a quienes ya están buscando activamente comprar, vender o invertir. Ambos canales se conectan directamente a tu CRM.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.items.1.q">¿Con qué CRMs pueden integrar mis campañas y formularios?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.items.1.a">Trabajamos con múltiples CRMs utilizados en el sector inmobiliario —como HubSpot, GoHighLevel, Pipedrive, Zoho, Salesforce y flujos conectados por webhook o WhatsApp— adaptándonos al sistema que ya opera tu equipo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.items.2.q">¿Quién es dueño de las cuentas publicitarias y los datos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.items.2.a">Siempre tú. Operamos dentro de tu propia cuenta de Meta Ads, Google Ads y CRM; nunca necesitas compartir contraseñas personales y pagas la inversión publicitaria directamente a las plataformas.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.items.3.q">¿Cómo funciona el servicio de Video Promocional y Tour de Fotos para Airbnb?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.items.3.a">Creamos un video promocional de la propiedad a partir de fotos o clips autorizados, listo para la web del operador, redes y anuncios. Para Airbnb incluimos en el mismo paquete la selección y secuencia de fotos por habitación (tour de fotos). Antes de incluir la publicación de video dentro de la ficha en una propuesta, confirmamos que el anfitrión tenga habilitada esa opción. El recorrido interactivo 360° se cotiza aparte según la captura disponible.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.items.4.q">¿Exigen contratos a largo plazo y en cuánto tiempo lanzan las campañas?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.items.4.a">Trabajamos sin contratos de permanencia forzosa. Tras la auditoría gratuita y la alineación de tu cuenta de Meta Ads, Google Ads y CRM, estructuramos y lanzamos las primeras campañas en pocos días.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. DARK PRE-FOOTER TYPEWRITER CTA & MARQUEE -->
+    <section class="prefooter-section js-glow-zone">
+      <div class="prefooter-glow" aria-hidden="true"></div>
+      <div class="container prefooter-container">
+        <div class="prefooter-card">
+          <div class="mono-kicker" data-i18n="prefooter.kicker">&gt; auditoria_gratuita(sin_compromiso)</div>
+          <h2 class="typewriter-heading">
+            <span data-i18n="prefooter.prefix">Cuéntanos qué quieres escalar:</span>
+            <span class="typewriter-dynamic" id="typewriterText">más leads con Meta Ads</span><span class="tw-caret" aria-hidden="true">|</span>
+          </h2>
+          <p class="prefooter-sub" data-i18n="prefooter.sub">
+            Sin contratos forzosos. Respuesta en menos de 24 horas hábiles.
+          </p>
+          <div class="prefooter-btns">
+            <button type="button" class="btn-lime btn-lg js-open-audit" data-i18n="prefooter.ctaPrimary">Solicitar Auditoría de Ads →</button>
+            <a href="https://wa.me/584247271032?text=Hola%20Growthive%2C%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Meta%20Ads%20y%20Google%20Ads." target="_blank" rel="noopener" class="btn-whatsapp-solid btn-lg" data-i18n="prefooter.ctaWs">
+              Escribir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="js-marquee-copy">Meta Ads Inmobiliarios ◆ Google Ads Search &amp; PMax ◆ Integración Multi-CRM ◆ Embudos &amp; Landing Pages ◆ Video Promocional de Propiedades ◆ Tour de Fotos Airbnb ◆ Recorrido 360° ◆ </span>
+          <span class="js-marquee-copy">Meta Ads Inmobiliarios ◆ Google Ads Search &amp; PMax ◆ Integración Multi-CRM ◆ Embudos &amp; Landing Pages ◆ Video Promocional de Propiedades ◆ Tour de Fotos Airbnb ◆ Recorrido 360° ◆ </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="footer-logo-link" aria-label="Growthive — Impulsa. Crece. Destaca.">
+          <img src="./assets/growthive-logo-dark.png" alt="Growthive — Impulsa. Crece. Destaca." class="footer-logo-img" loading="lazy" />
+        </a>
+        <p class="footer-desc" data-i18n="footer.desc">
+          Agencia de performance marketing inmobiliario enfocada en Meta Ads, Google Ads e integración Multi-CRM, con producción audiovisual estratégica para acelerar tus ventas.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/somosgrowthive" target="_blank" rel="noopener" aria-label="Instagram de Growthive">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=61556280331993" target="_blank" rel="noopener" aria-label="Facebook de Growthive">Facebook</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.colServices">Servicios</h4>
+        <a href="#soluciones" data-i18n="footer.s1">Meta Ads Inmobiliarios</a>
+        <a href="#soluciones" data-i18n="footer.s2">Google Ads de Alta Intención</a>
+        <a href="#soluciones" data-i18n="footer.s3">Integración Multi-CRM</a>
+        <a href="#video-airbnb" data-i18n="footer.s4">Video &amp; Tour Airbnb</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.colExplore">Explorar</h4>
+        <a href="#resultados" data-i18n="footer.e1">Clientes y Resultados</a>
+        <a href="#configurador" data-i18n="footer.e2">Configurador de Plan</a>
+        <a href="#contacto-auditoria" data-i18n="footer.e3">Solicitar Auditoría</a>
+        <a href="#preguntas" data-i18n="footer.e4">Preguntas Frecuentes</a>
+        <a href="#terminos" class="js-open-terms" data-i18n="terms.linkLabel">Términos y Condiciones</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.colContact">Contacto Directo</h4>
+        <a href="tel:+584247271032">+58 424-7271032</a>
+        <a href="mailto:somosgrowthive@gmail.com">somosgrowthive@gmail.com</a>
+        <a href="https://wa.me/584247271032" target="_blank" rel="noopener" data-i18n="footer.wsDirect">WhatsApp Directo ↗</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Growthive. Todos los derechos reservados.</span>
+      <div class="footer-bottom-links">
+        <a href="#terminos" class="js-open-terms" data-i18n="terms.linkLabel">Términos y Condiciones</a>
+        <span aria-hidden="true">·</span>
+        <span>Impulsa. Crece. Destaca.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BOTTOM-RIGHT WIDGET STACK -->
+  <div class="floating-stack" aria-label="Quick actions">
+    <button type="button" class="fab-btn fab-scroll-top" id="scrollTopBtn" aria-label="Back to top" hidden>↑</button>
+    <button type="button" class="fab-btn fab-calendar js-open-audit" title="Solicitar Auditoría de Ads" aria-label="Solicitar Auditoría de Ads">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    </button>
+    <a href="https://wa.me/584247271032?text=Hola%20Growthive%2C%20quisiera%20conversar%20sobre%20Meta%20Ads%20y%20Google%20Ads." target="_blank" rel="noopener" class="fab-btn fab-whatsapp" title="WhatsApp" aria-label="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.81 14.11c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.33-1.75-.65-3.08-1.33-5.09-4.45-5.24-4.65-.15-.2-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.81-.39.2 0 .41.01.59.01.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.32.38-.46.51-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.31.15.49.13.67-.08.18-.21.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.78.84 2.09.99.31.15.51.23.59.36.08.13.08.75-.17 1.45z"/></svg>
+    </a>
+    <button type="button" class="fab-btn fab-chat" id="openChatDrawerBtn" title="Growthive Assistant" aria-label="Growthive Assistant">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span class="chat-badge">1</span>
+    </button>
+  </div>
+
+  <!-- MINI INTERACTIVE DIAGNOSTIC DRAWER -->
+  <aside class="chat-drawer" id="chatDrawer" hidden aria-label="Growthive Assistant">
+    <div class="chat-drawer-head">
+      <div>
+        <strong data-i18n="chat.title">Asistente Growthive</strong>
+        <span data-i18n="chat.sub">Respuesta rápida para corredores</span>
+      </div>
+      <button type="button" id="closeChatDrawerBtn" aria-label="Cerrar asistente">✕</button>
+    </div>
+    <div class="chat-drawer-body">
+      <p class="chat-bot-msg" data-i18n="chat.botMsg">¡Hola! ¿Cuál es tu prioridad principal hoy?</p>
+      <div class="chat-quick-opts">
+        <button type="button" class="chat-opt js-chat-audit" data-topic-idx="0" data-i18n="chat.o1">Escalar leads con Meta &amp; Google Ads</button>
+        <button type="button" class="chat-opt js-chat-audit" data-topic-idx="0" data-i18n="chat.o2">Conectar mis campañas con mi CRM</button>
+        <button type="button" class="chat-opt js-chat-audit" data-topic-idx="3" data-i18n="chat.o3">Video Promocional &amp; Tour Airbnb</button>
+        <button type="button" class="chat-opt js-chat-audit" data-topic-idx="4" data-i18n="chat.o4">Cotizar Recorrido 360° (aparte)</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CINEMA VIDEO PREVIEW MODAL -->
+  <div class="modal-backdrop" id="videoModal" hidden role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-card modal-cinema">
+      <button type="button" class="modal-close" id="closeVideoModal" aria-label="Close preview">✕</button>
+      <div class="cinema-viewport">
+        <img id="videoModalImg" src="./assets/villa-exterior.jpg" alt="Property preview" class="cinema-active-play" />
+        <div class="cinema-scrim"></div>
+        <div class="cinema-hud">
+          <div class="cinema-progress-bar"><span id="cinemaProgressFill"></span></div>
+          <div class="cinema-controls">
+            <button type="button" class="btn-cinema-play" id="cinemaPlayToggle">❚❚ Pausar Preview</button>
+            <span class="cinema-format-badge" id="videoModalFormat">16:9 · Web &amp; Anuncios</span>
+          </div>
+        </div>
+      </div>
+      <div class="cinema-info">
+        <div class="mono-kicker" id="videoModalKicker">&gt; produccion_autorizada</div>
+        <h3 id="videoModalTitle">Villa Brisa Marina</h3>
+        <p id="videoModalDesc"></p>
+        <div class="cinema-deliverables" id="videoModalDeliverables"></div>
+        <div class="cinema-footer-actions">
+          <button type="button" class="btn-lime js-open-audit" data-topic-idx="3" data-i18n="video.modalCta">Solicitar Muestra para mi Propiedad →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUDIT / PROPOSAL MODAL -->
+  <div class="modal-backdrop" id="auditModal" hidden role="dialog" aria-modal="true" aria-labelledby="auditModalTitle">
+    <div class="modal-card modal-audit">
+      <button type="button" class="modal-close" id="closeAuditModal" aria-label="Close modal">✕</button>
+      <div class="mono-kicker" data-i18n="form.modalKicker">&gt; solicitud_auditoria_growthive</div>
+      <h3 id="auditModalTitle" data-i18n="form.modalTitle">Solicita tu Auditoría de Meta Ads y Google Ads</h3>
+      <p class="modal-sub" data-i18n="form.modalSub">Completa tus datos y recibe un diagnóstico personalizado para escalar tus campañas y flujo comercial.</p>
+
+      <div id="hubspotModalEmbedTarget"></div>
+      <form id="auditForm" class="hs-form js-hubspot-form" data-form-location="modal-audit">
+        <div class="form-row">
+          <label>
+            <span data-i18n="form.firstName">Nombre *</span>
+            <input type="text" name="firstname" id="modalFirstName" required data-i18n-placeholder="form.phFirst" placeholder="Ej. Camila" />
+          </label>
+          <label>
+            <span data-i18n="form.lastName">Apellido *</span>
+            <input type="text" name="lastname" id="modalLastName" required data-i18n-placeholder="form.phLast" placeholder="Ej. Mendoza" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span data-i18n="form.email">Correo electrónico *</span>
+            <input type="email" name="email" id="modalEmail" required data-i18n-placeholder="form.phEmail" placeholder="nombre@inmobiliaria.com" />
+          </label>
+          <label>
+            <span data-i18n="form.phone">Teléfono / WhatsApp *</span>
+            <div class="phone-input-group">
+              <div class="country-picker" data-default-iso="US">
+                <input type="hidden" class="phone-country-code" value="+1" />
+                <button type="button" class="country-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Código de país">
+                  <span class="cp-flag"></span>
+                  <span class="cp-dial">+1</span>
+                  <span class="cp-caret" aria-hidden="true">▾</span>
+                </button>
+                <div class="country-dropdown" hidden>
+                  <input type="search" class="country-search" data-i18n-placeholder="form.searchCountry" placeholder="Buscar país o +código..." autocomplete="off" />
+                  <ul class="country-list" role="listbox"></ul>
+                </div>
+              </div>
+              <input type="tel" name="phone" id="modalPhone" required placeholder="424 727 1032" />
+            </div>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span data-i18n="form.companyModal">Inmobiliaria / Rol *</span>
+            <input type="text" name="company" id="modalCompany" required data-i18n-placeholder="form.phCompany" placeholder="Ej. Corredora / Operadora" />
+          </label>
+          <label>
+            <span data-i18n="form.service">Servicio de interés *</span>
+            <select name="service_interest" id="leadService" class="js-service-select" required>
+              <option value="Meta Ads + Google Ads (Marketing Principal)">Meta Ads + Google Ads (Marketing Principal)</option>
+              <option value="Solo Meta Ads Inmobiliarios">Solo Meta Ads Inmobiliarios</option>
+              <option value="Solo Google Ads de Alta Intención">Solo Google Ads de Alta Intención</option>
+              <option value="Video Promocional + Tour de Fotos Airbnb">Video Promocional + Tour de Fotos Airbnb</option>
+              <option value="Recorrido Interactivo 360° (Cotizar aparte)">Recorrido Interactivo 360° (Cotizar aparte)</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span data-i18n="form.notesModal">Cuéntanos brevemente tu zona, CRM o meta mensual</span>
+          <textarea name="message" id="leadNotes" rows="3" data-i18n-placeholder="form.phNotes" placeholder="Ej. Queremos generar leads calificados con Meta Ads y Google Ads en nuestra zona."></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-lime btn-lg btn-full" data-i18n="form.submitModal">Enviar Solicitud →</button>
+        </div>
+        <p class="form-legal-note">
+          <span data-i18n="form.legalPre">Al enviar este formulario aceptas nuestros</span>
+          <button type="button" class="link-inline js-open-terms" data-i18n="terms.linkLabel">Términos y Condiciones</button>.
+        </p>
+        <div class="hs-form-feedback" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TERMS & CONDITIONS MODAL -->
+  <div class="modal-backdrop" id="termsModal" hidden role="dialog" aria-modal="true" aria-labelledby="termsModalTitle">
+    <div class="modal-card modal-terms">
+      <button type="button" class="modal-close" id="closeTermsModal" aria-label="Cerrar términos">✕</button>
+      <div class="mono-kicker" data-i18n="terms.kicker">&gt; legal_somosgrowthive</div>
+      <h3 id="termsModalTitle" data-i18n="terms.title">Términos y Condiciones</h3>
+      <div class="terms-body" id="termsModalBody"></div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=51637630"></script>
+</body>
+</html>
